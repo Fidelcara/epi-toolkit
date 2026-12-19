@@ -6,7 +6,7 @@ Este documento es la especificación de trabajo para el agente que programa. Lee
 
 - Las tareas se hacen en orden de identificador (la 4B va después de la 4 y antes de la 5). No empieces una tarea si sus dependencias no tienen los tests en verde.
 - Cada tarea termina con: código en `src/epitools/`, tests en `tests/`, docstring completo y una línea en `CHANGELOG.md`.
-- Usa siempre `tests/fixtures/infur_muestra.csv` (3.070 filas) para los tests. El archivo completo solo se usa en las pruebas de rendimiento marcadas con `@pytest.mark.lento`.
+- Usa siempre `tests/fixtures/infur_muestra.csv` (3.062 filas) para los tests. El archivo completo solo se usa en las pruebas de rendimiento marcadas con `@pytest.mark.lento`.
 - Si una tarea exige una decisión que no está en este documento, no la inventes: añádela a la sección "Preguntas abiertas" y sigue con la siguiente tarea.
 
 ## Principios de diseño
@@ -62,7 +62,7 @@ Dependencias base: `pandas`, `pyarrow`, `openpyxl`, `pandera`, `geopandas`, `sha
 - Convierte las fechas a `datetime64` y los identificadores a enteros o texto, según el diccionario.
 - Añade en `df.attrs` la ruta, el hash SHA-256 del archivo y la fecha de lectura.
 - Función auxiliar `cachear_parquet(ruta_xlsx) -> Path`: el xlsx de 50 MB tarda minutos en leerse; el parquet, segundos.
-*Aceptación:* leer la muestra devuelve 3.070 filas y 63 columnas con los tipos del diccionario; leer el mismo archivo dos veces da el mismo hash.
+*Aceptación:* leer la muestra devuelve 3.062 filas y 63 columnas con los tipos del diccionario; leer el mismo archivo dos veces da el mismo hash.
 
 **1.2 `EsquemaWAHIS`** (`esquema.py`, pandera)
 - Columnas obligatorias y tipos del diccionario.

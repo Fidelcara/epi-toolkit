@@ -8,7 +8,7 @@ Este repositorio empieza con la especificación del trabajo:
 - `DICCIONARIO_DATOS.md`: las 63 columnas de la extracción WAHIS y los problemas de calidad detectados.
 - `AGENTS.md`: normas para los agentes que programan en el repositorio.
 - `LECCIONES.md`: lecciones aprendidas.
-- `tests/fixtures/infur_muestra.csv`: muestra de 3.070 filas para los tests.
+- `tests/fixtures/infur_muestra.csv`: muestra de 3.062 filas para los tests.
 
 ## Cita obligatoria de los datos
 
