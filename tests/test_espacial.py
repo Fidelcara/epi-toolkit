@@ -154,6 +154,14 @@ def test_vecino_excluye_aproximadas_y_avisa():
     assert d["ob_0"] == pytest.approx(3 * KM_POR_GRADO)
 
 
+def test_vecino_con_menos_de_dos_brotes():
+    """Un filtro puede dejar un solo brote (o ninguno): no hay distancia, pero no es un error."""
+    uno = _brotes(lon=[0], lat=[0])
+    assert e.vecino_mas_cercano(uno).isna().all()
+    assert e.vecino_mas_cercano(uno, solo_anteriores=True).isna().all()
+    assert e.vecino_mas_cercano(uno.iloc[0:0]).empty
+
+
 # --- 5.3 Densidad de núcleo ---
 
 
@@ -335,6 +343,11 @@ def test_knox_sin_interaccion():
         fechas=pd.Timestamp("2020-01-01") + pd.to_timedelta(dias, "D"),
     )
     assert e.test_knox(datos, distancia_km=50, dias=30)["p"] > 0.05
+
+
+def test_knox_necesita_dos_brotes():
+    with pytest.raises(ValueError, match="al menos 2 brotes"):
+        e.test_knox(_brotes(lon=[0], lat=[0]), distancia_km=50, dias=30)
 
 
 # --- 5.8 Mapa ---

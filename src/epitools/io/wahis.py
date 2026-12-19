@@ -12,6 +12,8 @@ from pathlib import Path
 import geopandas as gpd
 import pandas as pd
 
+from epitools.esquema import validar
+
 # Tipos de las columnas (nombres ya en minúsculas), según DICCIONARIO_DATOS.md
 COLUMNAS_FECHA = [
     "event_start_date",
@@ -89,9 +91,14 @@ def leer_wahis(ruta: str | Path) -> pd.DataFrame:
         ruta: Ruta al archivo de datos.
 
     Returns:
-        DataFrame con nombres de columna en minúsculas y tipos del diccionario.
-        En `df.attrs["fuente"]` quedan la ruta, el hash SHA-256 del archivo y
-        la fecha de lectura (necesarios para la reproducibilidad).
+        DataFrame con nombres de columna en minúsculas y tipos del diccionario,
+        validado con el esquema común (`esquema.validar`). En
+        `df.attrs["fuente"]` quedan la ruta, el hash SHA-256 del archivo y la
+        fecha de lectura (necesarios para la reproducibilidad).
+
+    Raises:
+        ValueError: si los datos no cumplen el esquema; el mensaje nombra la
+            columna, la comprobación y la fila de cada error.
 
     No hace: no limpia ni consolida los datos. Una fila sigue siendo
     brote × especie × informe.
@@ -115,7 +122,7 @@ def leer_wahis(ruta: str | Path) -> pd.DataFrame:
     }
     if origen:
         df.attrs["fuente"]["origen"] = origen
-    return df
+    return validar(df)  # se valida en la entrada; el resto del paquete confía en el esquema
 
 
 def cachear_parquet(ruta_xlsx: str | Path, ruta_parquet: str | Path | None = None) -> Path:

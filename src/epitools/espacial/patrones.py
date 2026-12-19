@@ -67,6 +67,9 @@ def vecino_mas_cercano(
     puntos = puntos_brote(df, excluir_aproximadas)
     if solo_anteriores:
         puntos = puntos.dropna(subset=[campo_fecha]).reset_index(drop=True)
+    indice = pd.Index(puntos["outbreak_id"], name="outbreak_id")
+    if len(puntos) < 2:  # no hay otro brote con el que medir
+        return pd.Series(np.nan, index=indice, name="distancia_km", dtype="float64")
     coords = radianes(puntos)
     arbol = BallTree(coords, metric="haversine")
     if solo_anteriores:
@@ -74,9 +77,7 @@ def vecino_mas_cercano(
     else:
         distancias, _ = arbol.query(coords, k=2)  # el primero es el propio punto
         km = distancias[:, 1] * RADIO_TIERRA_KM
-    return pd.Series(
-        km, index=pd.Index(puntos["outbreak_id"], name="outbreak_id"), name="distancia_km"
-    )
+    return pd.Series(km, index=indice, name="distancia_km")
 
 
 def _pares_cercanos(coords: np.ndarray, distancia_km: float) -> tuple[np.ndarray, np.ndarray]:
@@ -197,6 +198,8 @@ def test_knox(
     puntos = puntos_brote(df, excluir_aproximadas).dropna(subset=[campo_fecha])
     t = fechas_en_dias(puntos[campo_fecha])
     n = len(t)
+    if n < 2:
+        raise ValueError("El test de Knox necesita al menos 2 brotes con fecha y coordenadas.")
     filas, columnas = _pares_cercanos(radianes(puntos), distancia_km)
     unicos = filas < columnas  # cada par una vez y sin el propio punto
     i, j = filas[unicos], columnas[unicos]

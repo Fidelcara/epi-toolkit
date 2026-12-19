@@ -30,6 +30,12 @@ def serie_temporal(
     """
     por = list(por or [])
     unicos = brotes_unicos(df, por).dropna(subset=[campo_fecha])
+    if unicos.empty:  # ningún brote con fecha: tabla vacía con las mismas columnas
+        vacia = unicos[por].assign(
+            periodo=pd.Series(dtype="datetime64[ns]"), brotes=pd.Series(dtype="int64")
+        )
+        vacia.attrs = dict(df.attrs)
+        return vacia
     periodo = unicos[campo_fecha].dt.to_period(frecuencia).rename("periodo")
     peso = peso_brotes(unicos, ponderar_cluster)
     tabla = peso.groupby([*[unicos[c] for c in por], periodo]).sum()

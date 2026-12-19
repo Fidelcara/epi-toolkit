@@ -116,6 +116,29 @@ def test_limites_desde_archivo_con_hash(ruta_muestra, df_limpio, tmp_path):
     assert repetir_ejecucion(tmp_path / "r" / "manifiesto.json")["identico"]
 
 
+def test_repetir_comprueba_los_limites(ruta_muestra, tmp_path, monkeypatch):
+    limites = gpd.GeoDataFrame(
+        {"zona": ["oeste", "este"]},
+        geometry=[box(-180, -90, 0, 90), box(0, -90, 180, 90)],
+        crs="EPSG:4326",
+    )
+    (tmp_path / "capas").mkdir()
+    ruta_limites = tmp_path / "capas" / "limites.geojson"
+    limites.to_file(ruta_limites, driver="GeoJSON")
+    monkeypatch.chdir(tmp_path / "capas")  # ruta relativa, válida solo desde esta carpeta
+    parametros = {"limites": "limites.geojson", "campo_id": "zona"}
+    ejecutar_analisis(ruta_muestra, "espacial.agregar_por_area", parametros, None, None, "../r")
+    manifiesto = tmp_path / "r" / "manifiesto.json"
+
+    monkeypatch.chdir(tmp_path)  # desde otra carpeta se usa la ruta absoluta del manifiesto
+    assert repetir_ejecucion(manifiesto)["identico"]
+
+    ruta_limites.unlink()
+    limites.iloc[:1].to_file(ruta_limites, driver="GeoJSON")  # la capa ha cambiado
+    with pytest.raises(ValueError, match="'limites'"):
+        repetir_ejecucion(manifiesto)
+
+
 def test_datos_en_memoria(df_muestra, tmp_path):
     ejecucion = ejecutar_analisis(df_muestra, "metricas.completitud", {}, None, None, tmp_path)
     assert ejecucion.manifiesto["datos"]["sha256"] == df_muestra.attrs["fuente"]["sha256"]

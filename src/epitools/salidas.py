@@ -268,7 +268,8 @@ def repetir_ejecucion(
         `sha256_original`, `sha256_nuevo` y `archivo` (el resultado repetido).
 
     Raises:
-        ValueError: si el archivo de datos no tiene el hash del manifiesto.
+        ValueError: si el archivo de datos o un archivo extra (como `limites`)
+            no tiene el hash del manifiesto.
     """
     ruta_manifiesto = Path(ruta_manifiesto)
     manifiesto = json.loads(ruta_manifiesto.read_text(encoding="utf-8"))
@@ -277,11 +278,20 @@ def repetir_ejecucion(
         raise ValueError(
             f"El archivo de datos {ruta_datos} no es el del manifiesto (hash SHA-256 distinto)."
         )
+    # Archivos extra: mismo hash y la ruta absoluta registrada (no la relativa original)
+    parametros = dict(manifiesto["parametros"])
+    for nombre, extra in manifiesto["archivos_extra"].items():
+        if hash_archivo(extra["ruta"]) != extra["sha256"]:
+            raise ValueError(
+                f"El archivo '{nombre}' ({extra['ruta']}) no es el del manifiesto "
+                "(hash SHA-256 distinto)."
+            )
+        parametros[nombre] = extra["ruta"]
     carpeta = Path(carpeta) if carpeta else ruta_manifiesto.parent / "repeticion"
     nueva = ejecutar_analisis(
         ruta_datos,
         manifiesto["funcion"],
-        manifiesto["parametros"],
+        parametros,
         manifiesto["filtro"],
         manifiesto["consolidacion"],
         carpeta,

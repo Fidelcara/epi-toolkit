@@ -151,6 +151,14 @@ def test_serie_temporal_rellena_ceros_por_grupo(animales):
     assert s.attrs["fuente"] == animales.attrs["fuente"]  # la figura necesita la procedencia
 
 
+def test_serie_temporal_sin_fechas_devuelve_tabla_vacia(animales):
+    sin_fechas = animales.assign(outbreak_start_date=pd.NaT)
+    s = m.serie_temporal(sin_fechas, por=["region"])
+    assert s.empty and list(s.columns) == ["region", "periodo", "brotes"]
+    assert s.attrs["fuente"] == animales.attrs["fuente"]
+    assert m.estacionalidad(sin_fechas).empty
+
+
 def test_estacionalidad(animales):
     e = m.estacionalidad(animales)
     assert e["mes"].between(1, 12).all()

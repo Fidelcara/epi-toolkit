@@ -1,4 +1,5 @@
 import pandas as pd
+import pytest
 
 from epitools.io import a_geodataframe, cachear_parquet, hash_archivo, leer_wahis
 
@@ -14,6 +15,16 @@ def test_leer_muestra_filas_columnas_y_tipos(df_muestra):
     # Los identificadores son códigos: "1000010258" (antiguos) u "ob_86971" (nuevos)
     assert pd.api.types.is_string_dtype(df_muestra["outbreak_id"])
     assert df_muestra["outbreak_id"].notna().all()
+
+
+def test_leer_valida_el_esquema(ruta_muestra, tmp_path):
+    crudo = pd.read_csv(ruta_muestra, dtype=str)
+    columna = next(c for c in crudo.columns if c.lower() == "latitude")
+    crudo.loc[3, columna] = "95"  # latitud imposible
+    ruta = tmp_path / "invalido.csv"
+    crudo.to_csv(ruta, index=False)
+    with pytest.raises(ValueError, match="columna 'latitude'.*fila 3"):
+        leer_wahis(ruta)
 
 
 def test_hash_estable_y_guardado_en_attrs(ruta_muestra, df_muestra):
