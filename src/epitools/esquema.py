@@ -41,7 +41,7 @@ EsquemaWAHIS = pa.DataFrameSchema(
         "region": _texto(REGIONES),
         "reason_for_notification": _texto(),
         "event_start_date": _fecha(),
-        "event_confirmation_date": _fecha(),
+        "event_confirmation_date": _fecha(nullable=True),  # 5 vacías en la extracción completa
         "terra_aqua": _texto(["Terrestrial", "Aquatic"]),
         "report_id": pa.Column("int64"),
         "in_fur": _texto(["IN", "FUR"]),

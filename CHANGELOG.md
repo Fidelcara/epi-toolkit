@@ -3,5 +3,7 @@
 Formato: una línea por tarea de `ROADMAP.md`, la más reciente arriba.
 
 ## 0.1.0 (sin publicar)
+- Tarea 3: especificaciones de filtro JSON con y/o/no y validación legible; filtros espaciales (caja, polígono, radio geodésico) y temporales (activos, ventana móvil, temporada, primeras apariciones).
+- Tarea 2: diez filtros básicos sin distinción de mayúsculas ni tildes, con aviso y sugerencias para valores inexistentes.
 - Tarea 1: lectura de WAHIS (xlsx, csv, parquet), esquema pandera, limpieza con tablas de especies y motivos, y consolidación por brote-especie y por brote.
 - Tarea 0: esqueleto del paquete, configuración de pytest y ruff.

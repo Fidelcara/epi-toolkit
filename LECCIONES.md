@@ -18,3 +18,8 @@ Registro de errores y trampas encontrados. Cada entrada: fecha, qué pasó y la 
 - **Leer todo como texto y tipar después** (`dtype=str` en CSV y xlsx) garantiza que el CSV, el xlsx y el parquet producen exactamente los mismos tipos.
 - **Los informes de seguimiento dejan vacíos los recuentos que no cambian.** Por eso la política `ultimo_informe` toma el último valor no vacío de cada recuento, no la última fila tal cual (que tendría casi todo vacío).
 - **`location_approx`, `is_wild` e `is_cluster` llegan como texto "True"/"False" desde CSV:** se convierten a lógico en la lectura.
+
+## 2026-12-19. Tareas 2 y 3 (filtros)
+- **`event_confirmation_date` tiene 5 filas vacías en la extracción completa** aunque el porcentaje redondeado sea 0,0 %. Revisa recuentos exactos, no porcentajes, antes de declarar una columna obligatoria.
+- **Unir textos por grupo con una función de Python es lento** (4 s para 194.000 brotes). Como la mayoría de brotes tiene una sola especie, basta con unir textos solo en los grupos con varios valores (`_unir_valores`).
+- **Los modelos de lenguaje mandan a veces números como texto** (`"10"`). `aplicar_filtro` convierte los parámetros a su tipo con pydantic antes de llamar al filtro.

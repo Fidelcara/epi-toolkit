@@ -145,6 +145,18 @@ def consolidar_brote_especie(
     return resultado
 
 
+def _unir_valores(df: pd.DataFrame, columna: str) -> pd.Series:
+    """Valores distintos de `columna` en cada brote, ordenados y separados por "; "."""
+    unicos = df[["outbreak_id", columna]].drop_duplicates().sort_values(columna)
+    grupos = unicos.groupby("outbreak_id", sort=False)[columna]
+    resultado = grupos.first()
+    # Solo los brotes con varios valores necesitan unir textos (la mayoría tiene uno)
+    varios = grupos.size() > 1
+    multiples = unicos[unicos["outbreak_id"].isin(varios.index[varios])]
+    resultado[varios] = multiples.groupby("outbreak_id")[columna].agg("; ".join)
+    return resultado
+
+
 def consolidar_brote(
     df: pd.DataFrame, politica: Literal["suma", "ultimo_informe"] = "suma"
 ) -> pd.DataFrame:
@@ -179,11 +191,9 @@ def consolidar_brote(
     columnas_brote = [c for c in df.columns if c not in [*COLUMNAS_ESPECIE, "outbreak_id"]]
     resultado = grupos[columnas_brote].first()
     resultado[RECUENTOS] = grupos[RECUENTOS].sum(min_count=1)
-    resultado["especies"] = grupos["species"].agg(lambda s: "; ".join(sorted(set(s))))
+    resultado["especies"] = _unir_valores(df, "species")
     if "grupo_especie" in df:
-        resultado["grupos_especie"] = grupos["grupo_especie"].agg(
-            lambda s: "; ".join(sorted(set(s)))
-        )
+        resultado["grupos_especie"] = _unir_valores(df, "grupo_especie")
     resultado["n_especies"] = grupos.size()
     resultado["is_wild"] = grupos["is_wild"].any()
     resultado["n_brotes"] = resultado["n_outbreaks_cluster"]
