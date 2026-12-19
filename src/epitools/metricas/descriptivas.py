@@ -77,7 +77,8 @@ def resumen_campo(df: pd.DataFrame, campo: str) -> pd.DataFrame:
     - Numérico: n, vacíos, media, desviación típica, mínimo, cuartiles, máximo y suma.
     - Fecha: n, vacíos, mínimo, máximo y número de filas por año.
     - Categórico (texto o lógico): frecuencia y porcentaje de los 20 valores
-      más frecuentes, "otros" con el resto y "vacíos".
+      más frecuentes, "otros" con el resto y "vacíos". El número de valores
+      distintos va en `attrs["valores_distintos"]`.
 
     Args:
         df: Datos de brotes.
@@ -125,6 +126,8 @@ def resumen_campo(df: pd.DataFrame, campo: str) -> pd.DataFrame:
     resultado["porcentaje"] = (
         resultado["valor"].astype(float) / len(df) * 100 if tipo == "categorico" else float("nan")
     )
+    if tipo == "categorico":
+        resultado.attrs["valores_distintos"] = len(frecuencias)
     return resultado
 
 

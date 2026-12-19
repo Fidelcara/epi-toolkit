@@ -46,6 +46,7 @@ epitools = ["referencias/*.csv"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]  # para importar evals/ en los tests
 markers = ["lento: pruebas con el archivo completo o muy costosas"]
 addopts = "-m 'not lento'"
 

@@ -35,6 +35,7 @@ def crear_agente(
     tipo: Literal["codigo", "herramientas"] = "codigo",
     num_ctx: int = 16384,
     max_pasos: int = 10,
+    verbosidad: int = 1,
 ):
     """Crea un agente de smolagents con las herramientas de epitools.
 
@@ -48,6 +49,8 @@ def crear_agente(
         num_ctx: Tamaño de contexto para Ollama (su valor por defecto, 2048,
             se queda corto para las descripciones de las herramientas).
         max_pasos: Número máximo de pasos del agente.
+        verbosidad: Lo que muestra el agente mientras trabaja: 0 solo errores,
+            1 cada paso (por defecto), 2 también los mensajes al modelo.
 
     Returns:
         Agente listo para `agente.run(pregunta)`.
@@ -59,5 +62,9 @@ def crear_agente(
         modelo = LiteLLMModel(model_id=modelo, api_base=api_base, num_ctx=num_ctx)
     clase = CodeAgent if tipo == "codigo" else ToolCallingAgent
     return clase(
-        tools=herramientas(), model=modelo, max_steps=max_pasos, instructions=INSTRUCCIONES
+        tools=herramientas(),
+        model=modelo,
+        max_steps=max_pasos,
+        instructions=INSTRUCCIONES,
+        verbosity_level=verbosidad,
     )

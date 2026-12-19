@@ -32,6 +32,7 @@ def test_resumen_categorico_coincide_con_value_counts(df_muestra):
     assert _valor(r, vc.index[0]) == vc.iloc[0]
     assert _valor(r, "otros") == vc.iloc[20:].sum()  # más de 20 especies
     assert r["valor"].sum() == len(df_muestra)  # top 20 + otros + vacíos = todas las filas
+    assert r.attrs["valores_distintos"] == len(vc)
 
 
 def test_resumen_fecha(df_muestra):

@@ -43,3 +43,10 @@ Registro de errores y trampas encontrados. Cada entrada: fecha, qué pasó y la 
 - **Para repetir un resultado byte a byte** hay que leer los datos por su ruta absoluta (la ruta aparece en el informe) y no escribir fechas de creación dentro del archivo de resultado.
 - **Las sugerencias de los filtros llegan como avisos de Python**, que un agente no ve: las herramientas los recogen y los devuelven en el texto de la respuesta.
 - **La herramienta `@tool` de smolagents necesita el código fuente de la función** (`inspect.getsource`): no funciona con funciones definidas en una consola interactiva.
+
+## 2026-12-19. Tarea 7 (evaluación)
+- **Haversine y la geodésica WGS84 no dan la misma distancia**: difieren hasta un 0,4 % en la muestra (0,9 km a menos de 300 km de Varsovia). Un brote a 99,8 km puede quedar dentro con un método y fuera con el otro. La pregunta del radio coincide porque no hay brotes entre 99 y 101 km; si cambia la muestra, revísala.
+- **`recuentos` sin agrupación devuelve una fila por unidad** (animales, colmenas, kg) cuando hay varias. Para "¿cuántos brotes hay en total?" el agente tiene que sumar los brotes de esas filas o usar `filtrar_brotes`. Es un punto que la evaluación con modelos pequeños debe vigilar.
+- **`resumen_campo` no daba el número de valores distintos** de un campo de texto, así que un agente no podía responder "¿cuántas especies distintas...?" sin contar filas de otra tabla. Ahora va en `attrs["valores_distintos"]`, que las herramientas devuelven como "Información adicional".
+- **Las respuestas de referencia se calculan sin epitools** (pandas puro) y un test comprueba que las funciones de epitools llegan a los mismos 30 valores: si una diferencia aparece, es un error de una de las dos implementaciones, no del modelo.
+

@@ -1,0 +1,165 @@
+# Generado por evals/generar_preguntas.py: no editar a mano.
+- id: P01
+  pregunta: ¿Cuántos brotes hay en total en los datos?
+  tipo: numero
+  respuesta: 8994
+  tolerancia_abs: 0
+- id: P02
+  pregunta: ¿Cuántos brotes de peste porcina africana (African swine fever) hay en total?
+  tipo: numero
+  respuesta: 2300
+  tolerancia_abs: 0
+- id: P03
+  pregunta: ¿Cuántos brotes de peste porcina africana en jabalíes (especie Sus scrofa) notificó Polonia
+    (POL)?
+  tipo: numero
+  respuesta: 374
+  tolerancia_abs: 0
+- id: P04
+  pregunta: ¿Cuántos brotes de peste porcina africana en jabalíes (especie Sus scrofa) notificó Polonia
+    (POL) con inicio en 2025?
+  tipo: numero
+  respuesta: 14
+  tolerancia_abs: 0
+- id: P05
+  pregunta: ¿Cuántos brotes de 'High pathogenicity avian influenza viruses (Inf. with) (poultry)' empezaron
+    en Europa en 2025?
+  tipo: numero
+  respuesta: 7
+  tolerancia_abs: 0
+- id: P06
+  pregunta: ¿Cuántos brotes de fiebre aftosa (Foot and mouth disease) notificó Sudáfrica (ZAF)?
+  tipo: numero
+  respuesta: 94
+  tolerancia_abs: 0
+- id: P07
+  pregunta: ¿Cuántos países notificaron brotes de dermatosis nodular contagiosa (Lumpy skin disease)?
+  tipo: numero
+  respuesta: 32
+  tolerancia_abs: 0
+- id: P08
+  pregunta: ¿Cuántos eventos distintos (epi_event_id) de influenza A de alta patogenicidad en aves no
+    de corral (non-poultry including wild birds) hay?
+  tipo: numero
+  respuesta: 102
+  tolerancia_abs: 0
+- id: P09
+  pregunta: ¿Cuántos brotes del serotipo H5N1 hay en total?
+  tipo: numero
+  respuesta: 1043
+  tolerancia_abs: 0
+- id: P10
+  pregunta: ¿Cuántos brotes en animales silvestres hubo en la región Americas?
+  tipo: numero
+  respuesta: 81
+  tolerancia_abs: 0
+- id: P11
+  pregunta: ¿Cuántos brotes con unidad epidemiológica Backyard (traspatio) hubo en la región Asia and
+    the Pacific?
+  tipo: numero
+  respuesta: 18
+  tolerancia_abs: 0
+- id: P12
+  pregunta: ¿Qué país notificó más brotes de fiebre aftosa (Foot and mouth disease)? Responde con su código
+    ISO3.
+  tipo: texto
+  respuesta: IDN
+- id: P13
+  pregunta: ¿Cuántos brotes de rabia (Rabies) hubo en la región Americas?
+  tipo: numero
+  respuesta: 4
+  tolerancia_abs: 0
+- id: P14
+  pregunta: ¿Cuántos brotes de gusano barrenador del ganado (Cochliomyia hominivorax) empezaron en 2025?
+  tipo: numero
+  respuesta: 140
+  tolerancia_abs: 0
+- id: P15
+  pregunta: ¿Cuántos casos de peste porcina africana en cerdos domésticos (especie Swine) se notificaron
+    en total? Suma todas las filas en animales.
+  tipo: numero
+  respuesta: 82546
+  tolerancia_abs: 0
+- id: P16
+  pregunta: ¿Cuántos animales muertos (dead) se notificaron por 'High pathogenicity avian influenza viruses
+    (Inf. with) (poultry)' en Europa? Suma todas las filas en animales.
+  tipo: numero
+  respuesta: 13113
+  tolerancia_abs: 0
+- id: P17
+  pregunta: ¿Cuántos animales se sacrificaron y eliminaron (killed_disposed) por fiebre aftosa en total?
+    Suma todas las filas en animales.
+  tipo: numero
+  respuesta: 49111
+  tolerancia_abs: 0
+- id: P18
+  pregunta: ¿Cuál es la letalidad (muertos / casos) de la peste porcina africana en jabalíes (especie
+    Sus scrofa), como proporción entre 0 y 1?
+  tipo: numero
+  respuesta: 0.892019
+  tolerancia_abs: 0.005
+- id: P19
+  pregunta: ¿Cuál es la morbilidad (casos / susceptibles) de la fiebre aftosa en bovinos (especie Cattle),
+    como proporción entre 0 y 1?
+  tipo: numero
+  respuesta: 0.056893
+  tolerancia_abs: 0.005
+- id: P20
+  pregunta: ¿Cuál es la mediana del retraso de notificación, en días, de 'High pathogenicity avian influenza
+    viruses (Inf. with) (poultry)' en Europa?
+  tipo: numero
+  respuesta: 8.5
+  tolerancia_abs: 0.5
+- id: P21
+  pregunta: ¿Cuál es la mediana de la duración de los brotes, en días, de dermatosis nodular contagiosa
+    (Lumpy skin disease)?
+  tipo: numero
+  respuesta: 147
+  tolerancia_abs: 0.5
+- id: P22
+  pregunta: ¿En qué mes de 2024 (número del 1 al 12) empezaron más brotes, contando todas las enfermedades?
+  tipo: numero
+  respuesta: 10
+  tolerancia_abs: 0
+- id: P23
+  pregunta: ¿Cuántos brotes empezaron en marzo de 2025, contando todas las enfermedades?
+  tipo: numero
+  respuesta: 47
+  tolerancia_abs: 0
+- id: P24
+  pregunta: ¿En qué año empezaron más brotes de fiebre aftosa (Foot and mouth disease)?
+  tipo: numero
+  respuesta: 2026
+  tolerancia_abs: 0
+- id: P25
+  pregunta: ¿Cuántos brotes hubo a 100 km o menos de Varsovia (longitud 21.01, latitud 52.23)?
+  tipo: numero
+  respuesta: 9
+  tolerancia_abs: 0
+- id: P26
+  pregunta: ¿Cuántos brotes estaban activos el 30 de junio de 2025 (iniciados ese día o antes y sin terminar)?
+  tipo: numero
+  respuesta: 382
+  tolerancia_abs: 0
+- id: P27
+  pregunta: ¿Cuántos brotes se notificaron como primera aparición de la enfermedad en el país?
+  tipo: numero
+  respuesta: 1304
+  tolerancia_abs: 0
+- id: P28
+  pregunta: ¿Qué porcentaje de las filas no tiene número de susceptibles (campo susceptible vacío)?
+  tipo: numero
+  respuesta: 38.994121
+  tolerancia_abs: 0.5
+- id: P29
+  pregunta: ¿Cuántas especies distintas aparecen en los brotes de influenza A de alta patogenicidad en
+    aves no de corral (non-poultry including wild birds)?
+  tipo: numero
+  respuesta: 118
+  tolerancia_abs: 0
+- id: P30
+  pregunta: ¿Cuántos brotes de peste porcina africana hubo en Europa contando cada fila cluster como un
+    solo brote (sin ponderar por n_outbreaks_cluster)?
+  tipo: numero
+  respuesta: 298
+  tolerancia_abs: 0
