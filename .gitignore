@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Datos completos: no se suben al repositorio (solo la muestra de tests)
+datos/
+*.xlsx
+*.parquet
+!tests/fixtures/*
+
+# Salidas de análisis y agentes
+salidas/
+resultados/
