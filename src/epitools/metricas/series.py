@@ -44,6 +44,7 @@ def serie_temporal(
         tabla = tabla.reindex(todos, fill_value=0)
     resultado = tabla.rename("brotes").reset_index()
     resultado["periodo"] = resultado["periodo"].dt.start_time
+    resultado.attrs = dict(df.attrs)  # procedencia de los datos (unstack y stack la pierden)
     return resultado
 
 

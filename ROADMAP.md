@@ -9,6 +9,14 @@ Este documento es la especificación de trabajo para el agente que programa. Lee
 - Usa siempre `tests/fixtures/infur_muestra.csv` (3.062 filas) para los tests. El archivo completo solo se usa en las pruebas de rendimiento marcadas con `@pytest.mark.lento`.
 - Si una tarea exige una decisión que no está en este documento, no la inventes: añádela a la sección "Preguntas abiertas" y sigue con la siguiente tarea.
 
+## Estado (19-12-2026)
+
+Las tareas 0 a 7 están implementadas en la rama `implementacion-roadmap`, con una línea por tarea en `CHANGELOG.md`. Los tests con la muestra y las 6 pruebas de rendimiento con el archivo completo (`pytest -m lento`) están en verde.
+
+- **Probado:** cada criterio de aceptación tiene su test; el servidor MCP se ha probado con el cliente MCP de Python, con `ToolCollection.from_mcp` de smolagents (mcp 1.x) y con OpenCode 1.19.6, que lista las 12 herramientas y ejecuta `recuentos` (con un modelo simulado).
+- **Sin probar:** la evaluación con modelos reales (tarea 7.2), porque necesita Ollama y los modelos. El ejecutor se ha probado con modelos simulados.
+- **Pendiente de tu revisión:** las preguntas abiertas y las decisiones tomadas durante la implementación, al final de este documento.
+
 ## Principios de diseño
 
 1. **Funciones puras.** Cada herramienta recibe un DataFrame (o GeoDataFrame) y parámetros, y devuelve un objeto nuevo. Nada de estado global, nada de modificar la entrada.

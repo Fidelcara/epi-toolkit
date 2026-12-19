@@ -14,14 +14,7 @@ from typing import Literal
 
 from smolagents import CodeAgent, LiteLLMModel, Model, ToolCallingAgent, tool
 
-from epitools.agentes.funciones import FUNCIONES_AGENTE
-
-INSTRUCCIONES = (
-    "Analizas brotes de enfermedades animales de WAHIS (WOAH) con las herramientas de "
-    "epitools. Comprueba primero el filtro con filtrar_brotes. Una fila no es un brote: "
-    "usa recuentos para contar brotes. Responde con los números que devuelven las "
-    "herramientas, indica los avisos y la carpeta donde se guardó cada resultado."
-)
+from epitools.agentes.funciones import FUNCIONES_AGENTE, INSTRUCCIONES
 
 
 def herramientas() -> list:

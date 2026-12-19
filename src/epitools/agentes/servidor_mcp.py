@@ -20,8 +20,8 @@ try:  # mcp 2.x
 except ImportError:  # mcp 1.x, que necesita ToolCollection.from_mcp de smolagents (mcpadapt)
     from mcp.server.fastmcp import FastMCP as MCPServer
 
-from epitools.agentes.funciones import FUNCIONES_AGENTE  # noqa: E402
-from epitools.agentes.herramientas import INSTRUCCIONES  # noqa: E402
+# Sin smolagents: el servidor solo necesita las funciones y el paquete mcp
+from epitools.agentes.funciones import FUNCIONES_AGENTE, INSTRUCCIONES  # noqa: E402
 
 
 def crear_servidor() -> MCPServer:

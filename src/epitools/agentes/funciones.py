@@ -32,6 +32,14 @@ from epitools.metricas import contar_brotes
 from epitools.salidas import Ejecucion, ejecutar_analisis
 
 MAX_FILAS = 30  # filas de una tabla que se devuelven al modelo
+
+# Instrucciones para el modelo (las usan el agente de smolagents y el servidor MCP)
+INSTRUCCIONES = (
+    "Analizas brotes de enfermedades animales de WAHIS (WOAH) con las herramientas de "
+    "epitools. Comprueba primero el filtro con filtrar_brotes. Una fila no es un brote: "
+    "usa recuentos para contar brotes. Responde con los números que devuelven las "
+    "herramientas, indica los avisos y la carpeta donde se guardó cada resultado."
+)
 _ATTRS_DE_ORIGEN = ("fuente", "filtro", "consolidacion")  # ya están en el manifiesto
 
 

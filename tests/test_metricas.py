@@ -148,6 +148,7 @@ def test_serie_temporal_rellena_ceros_por_grupo(animales):
     assert (s["brotes"] == 0).any()
     por_region = m.recuentos(animales, por=["region"]).set_index("region")["brotes"]
     assert s.groupby("region")["brotes"].sum().equals(por_region.sort_index().rename("brotes"))
+    assert s.attrs["fuente"] == animales.attrs["fuente"]  # la figura necesita la procedencia
 
 
 def test_estacionalidad(animales):
