@@ -93,6 +93,10 @@ TEXTOS = {
     "mediana": {"es": "mediana", "en": "median"},
     "no_mostrados": {"es": "valores ≤ 0 no mostrados", "en": "values ≤ 0 not shown"},
     "unidades_mezcladas": {"es": "unidades mezcladas", "en": "mixed units"},
+    "aproximadas": {
+        "es": "brotes con localización aproximada no mostrados",
+        "en": "outbreaks with approximate location not shown",
+    },
     "meses": {
         "es": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
         "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -161,7 +165,9 @@ def aplicar_estilo() -> None:
     plt.rcParams.update(ESTILO)
 
 
-def registrar(fig, funcion: str, parametros: dict, df: pd.DataFrame) -> None:
+def registrar(
+    fig, funcion: str, parametros: dict, df: pd.DataFrame, modulo: str = "epitools.graficos"
+) -> None:
     """Anota en la figura la función, los parámetros y la procedencia de los datos.
 
     `guardar_figura` copia esta información en el `.json` de metadatos: la
@@ -169,7 +175,7 @@ def registrar(fig, funcion: str, parametros: dict, df: pd.DataFrame) -> None:
     de consolidación, si los datos las llevan en `attrs`.
     """
     fig._epitools = {
-        "funcion": f"epitools.graficos.{funcion}",
+        "funcion": f"{modulo}.{funcion}",
         "parametros": parametros,
         "fuente": df.attrs.get("fuente"),
         "filtro": df.attrs.get("filtro"),

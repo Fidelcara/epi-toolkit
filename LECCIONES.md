@@ -29,3 +29,10 @@ Registro de errores y trampas encontrados. Cada entrada: fecha, qué pasó y la 
 - **El pie de figura con la cita se solapaba con etiquetas largas o giradas.** Con `constrained_layout` todos los elementos quedan dentro del lienzo y el pie, colocado por debajo, ya no se solapa.
 - **Un SVG de matplotlib cambia en cada guardado** (fecha e identificadores aleatorios). Con `metadata={"Date": None}` y `svg.hashsalt` fijo, el mismo gráfico da el mismo archivo byte a byte.
 - **`tabla_cruzada` con casos o muertos sumaba unidades distintas** (animales, colmenas, kg) sin avisar. Ahora avisa, como `recuentos`.
+
+## 2026-12-19. Tarea 5 (análisis espacial)
+- **La región "Europe" de WAHIS no cabe en EPSG:3035**: incluye Rusia hasta el Pacífico y Asia central. No asumas que "Europa" en WAHIS es la Europa de la proyección LAEA.
+- **pytest recoge como test cualquier función importada cuyo nombre empiece por `test_`**, también `test_knox`. Se evita con `test_knox.__test__ = False` en el código.
+- **esda va a cambiar la hipótesis alternativa de LISA** (aviso de obsolescencia). Se fija `alternative="two-sided"` para que los resultados no cambien al actualizar esda.
+- **DBSCAN espacio-temporal sin métrica propia**: basta con pasar a `DBSCAN(metric="precomputed")` una matriz dispersa con un 1 en cada par de vecinos (cerca en espacio y en tiempo) y `eps=1`.
+- **Con el archivo completo**, `vecino_mas_cercano` tarda 13 s (35 s con `solo_anteriores`) para 154.671 brotes con localización precisa; DBSCAN y Knox sobre los 75.548 brotes de PPA, 2 a 4 s (Knox con 99 permutaciones).

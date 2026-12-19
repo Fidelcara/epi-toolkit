@@ -295,3 +295,12 @@ Todas en `espacial/`. Reproyecta siempre a un CRS métrico antes de medir: EPSG:
 1. Consolidación de informes de seguimiento: ¿los recuentos de un informe posterior para el mismo brote y especie son incrementales (se suman) o sustituyen a los anteriores? La política por defecto será `suma` hasta que se confirme.
 2. Agrupación de especies: ¿qué grupos necesitas para tus proyectos (por ejemplo, distinguir aves de corral de traspatio)?
 3. Límites administrativos: ¿usas ya alguna capa de límites o se empieza con geoBoundaries?
+4. Política `ultimo_informe`: toma el último valor **no vacío** de cada recuento, porque los informes de seguimiento dejan vacíos los recuentos que no cambian. ¿Es la interpretación correcta?
+
+### Decisiones tomadas durante la implementación (revísalas)
+
+5. **CRS para zonas grandes.** La hoja de ruta solo preveía EPSG:3035 y UTM. La región "Europe" de WAHIS incluye Rusia y Asia central, fuera de la zona de uso de EPSG:3035, así que `crs_metrico` usa Mollweide (ESRI:54009, de igual área) para zonas de más de 12° de longitud fuera de Europa. Las distancias se miden siempre sobre la esfera (haversine), así que no dependen de esta elección.
+6. **`agregar_por_area` incluye por defecto las localizaciones aproximadas** (el resto de funciones espaciales las excluye). Son centroides administrativos y caen en el polígono correcto si los límites son de ese nivel o de uno superior.
+7. **`densidad_nucleo` devuelve un objeto `Superficie`** (malla, CRS, transformación, parámetros) en lugar de la tupla `(np.ndarray, transform)`: sin el CRS, la malla no se puede georreferenciar. El ancho de banda es la desviación típica del núcleo gaussiano.
+8. **Autocorrelación:** se añaden los pesos `rook` (los necesita el test del damero) y los valores p de LISA son bilaterales, como recomienda esda.
+9. **`estacionalidad` con `por`** dibuja el perfil mensual (% de brotes de cada grupo por mes) en lugar de un mapa de calor por grupo, que no permitiría comparar grupos de distinto tamaño.
