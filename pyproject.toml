@@ -21,7 +21,7 @@ dependencies = [
     "statsmodels>=0.14",
     "libpysal>=4.10",
     "esda>=2.5",
-    "matplotlib>=3.8",
+    "matplotlib>=3.10",
     "pyyaml>=6",
 ]
 

@@ -47,6 +47,27 @@ def peso_brotes(df: pd.DataFrame, ponderar_cluster: bool) -> pd.Series:
     return pd.Series(1, index=df.index)
 
 
+def contar_brotes(
+    df: pd.DataFrame, por: list[str] | None = None, ponderar_cluster: bool = True
+) -> pd.Series:
+    """Número de brotes por grupo: cada brote cuenta una vez y los clusters, varias.
+
+    Args:
+        df: Datos de brotes.
+        por: Columnas de agrupación. Sin agrupación devuelve el total.
+        ponderar_cluster: Contar las filas cluster como `n_outbreaks_cluster` brotes.
+
+    Returns:
+        Serie `brotes` con un valor por grupo (o con índice "total").
+    """
+    por = list(por or [])
+    unicos = brotes_unicos(df, por)
+    peso = peso_brotes(unicos, ponderar_cluster)
+    if not por:
+        return pd.Series({"total": peso.sum()}, name="brotes")
+    return peso.groupby([unicos[c] for c in por], dropna=False).sum().rename("brotes")
+
+
 def resumen_campo(df: pd.DataFrame, campo: str) -> pd.DataFrame:
     """Resume un campo según su tipo (numérico, fecha o categórico).
 
@@ -164,16 +185,10 @@ def recuentos(
         )
         por.append("quantitative_unit")
 
-    unicos = brotes_unicos(df, por)
-    brotes = (
-        peso_brotes(unicos, ponderar_cluster)
-        .groupby([unicos[c] for c in por] if por else (lambda _: "total"), dropna=False)
-        .sum()
-    )
     grupos = agrupar(df, por)
     tabla = pd.DataFrame(
         {
-            "brotes": brotes,
+            "brotes": contar_brotes(df, por, ponderar_cluster),
             "eventos": grupos["epi_event_id"].nunique(),
             "paises": grupos["iso_code"].nunique(),
             "filas": grupos.size(),
@@ -207,11 +222,14 @@ def tabla_cruzada(
         `columnas`; las combinaciones sin datos valen 0.
     """
     if valor == "brotes":
-        unicos = brotes_unicos(df, [filas, columnas])
-        serie = (
-            peso_brotes(unicos, ponderar_cluster).groupby([unicos[filas], unicos[columnas]]).sum()
-        )
+        serie = contar_brotes(df, [filas, columnas], ponderar_cluster)
     else:
+        if df["quantitative_unit"].nunique() > 1:
+            warnings.warn(
+                "Se suman recuentos de varias unidades (animales, colmenas, kg...): "
+                "filtra antes una sola 'quantitative_unit'.",
+                stacklevel=2,
+            )
         col = "cases" if valor == "casos" else "dead"
-        serie = df.groupby([filas, columnas])[col].sum()
+        serie = df.groupby([filas, columnas], dropna=False)[col].sum()
     return serie.unstack(columnas, fill_value=0)

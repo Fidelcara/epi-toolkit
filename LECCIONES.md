@@ -23,3 +23,9 @@ Registro de errores y trampas encontrados. Cada entrada: fecha, qué pasó y la 
 - **`event_confirmation_date` tiene 5 filas vacías en la extracción completa** aunque el porcentaje redondeado sea 0,0 %. Revisa recuentos exactos, no porcentajes, antes de declarar una columna obligatoria.
 - **Unir textos por grupo con una función de Python es lento** (4 s para 194.000 brotes). Como la mayoría de brotes tiene una sola especie, basta con unir textos solo en los grupos con varios valores (`_unir_valores`).
 - **Los modelos de lenguaje mandan a veces números como texto** (`"10"`). `aplicar_filtro` convierte los parámetros a su tipo con pydantic antes de llamar al filtro.
+
+## 2026-12-19. Tarea 4B (gráficos e informe EDA)
+- **`np.logspace` puede dejar fuera el valor máximo** por redondeo (10 ** log10(x) no siempre es x) y el histograma pierde una fila sin avisar. Usa `np.geomspace`, que conserva exactos los extremos. Lo detectó el test que compara la suma de las barras con el número de filas.
+- **El pie de figura con la cita se solapaba con etiquetas largas o giradas.** Con `constrained_layout` todos los elementos quedan dentro del lienzo y el pie, colocado por debajo, ya no se solapa.
+- **Un SVG de matplotlib cambia en cada guardado** (fecha e identificadores aleatorios). Con `metadata={"Date": None}` y `svg.hashsalt` fijo, el mismo gráfico da el mismo archivo byte a byte.
+- **`tabla_cruzada` con casos o muertos sumaba unidades distintas** (animales, colmenas, kg) sin avisar. Ahora avisa, como `recuentos`.

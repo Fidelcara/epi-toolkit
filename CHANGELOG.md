@@ -3,6 +3,7 @@
 Formato: una línea por tarea de `ROADMAP.md`, la más reciente arriba.
 
 ## 0.1.0 (sin publicar)
+- Tarea 4B: gráficos con paleta Okabe-Ito (barras, histograma, completitud, serie temporal, estacionalidad, retrasos, mapa de calor y dispersión), `guardar_figura` con cita de WOAH y metadatos JSON, e informe EDA en HTML autocontenido.
 - Tarea 4: resumen de campos, completitud, recuentos ponderados por cluster, tasas con IC de Wilson, duraciones y retrasos, series temporales, estacionalidad y tablas cruzadas.
 - Tarea 3: especificaciones de filtro JSON con y/o/no y validación legible; filtros espaciales (caja, polígono, radio geodésico) y temporales (activos, ventana móvil, temporada, primeras apariciones).
 - Tarea 2: diez filtros básicos sin distinción de mayúsculas ni tildes, con aviso y sugerencias para valores inexistentes.
