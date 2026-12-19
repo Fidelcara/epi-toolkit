@@ -304,3 +304,7 @@ Todas en `espacial/`. Reproyecta siempre a un CRS métrico antes de medir: EPSG:
 7. **`densidad_nucleo` devuelve un objeto `Superficie`** (malla, CRS, transformación, parámetros) en lugar de la tupla `(np.ndarray, transform)`: sin el CRS, la malla no se puede georreferenciar. El ancho de banda es la desviación típica del núcleo gaussiano.
 8. **Autocorrelación:** se añaden los pesos `rook` (los necesita el test del damero) y los valores p de LISA son bilaterales, como recomienda esda.
 9. **`estacionalidad` con `por`** dibuja el perfil mensual (% de brotes de cada grupo por mes) en lugar de un mapa de calor por grupo, que no permitiría comparar grupos de distinto tamaño.
+10. **Servidor MCP dentro del paquete** (`epitools.agentes.servidor_mcp`, comando `epitools-mcp`), con `mcp_server/servidor.py` como lanzador. Así funciona en cualquier carpeta una vez instalado el paquete.
+11. **mcp<2 en el extra `agentes`.** El servidor funciona con mcp 1.x (FastMCP) y 2.x (MCPServer), pero el cliente MCP de smolagents (mcpadapt 0.1.20) solo funciona con mcp 1.x. Cuando mcpadapt se actualice, se puede quitar el límite. Con smolagents no hace falta MCP: `herramientas()` da las mismas funciones.
+12. **Las herramientas de agente reciben el filtro como parámetro** en lugar de encadenar un `filtrar_brotes` previo: cada llamada es independiente y su manifiesto basta para repetirla. `filtrar_brotes` sirve para comprobar el filtro.
+13. **El informe HTML no lleva fecha de creación**, para que se pueda repetir byte a byte; la fecha está en el manifiesto.

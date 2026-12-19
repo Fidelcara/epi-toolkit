@@ -74,7 +74,9 @@ def vecino_mas_cercano(
     else:
         distancias, _ = arbol.query(coords, k=2)  # el primero es el propio punto
         km = distancias[:, 1] * RADIO_TIERRA_KM
-    return pd.Series(km, index=puntos["outbreak_id"].to_numpy(), name="distancia_km")
+    return pd.Series(
+        km, index=pd.Index(puntos["outbreak_id"], name="outbreak_id"), name="distancia_km"
+    )
 
 
 def _pares_cercanos(coords: np.ndarray, distancia_km: float) -> tuple[np.ndarray, np.ndarray]:

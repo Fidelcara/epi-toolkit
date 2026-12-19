@@ -36,3 +36,10 @@ Registro de errores y trampas encontrados. Cada entrada: fecha, qué pasó y la 
 - **esda va a cambiar la hipótesis alternativa de LISA** (aviso de obsolescencia). Se fija `alternative="two-sided"` para que los resultados no cambien al actualizar esda.
 - **DBSCAN espacio-temporal sin métrica propia**: basta con pasar a `DBSCAN(metric="precomputed")` una matriz dispersa con un 1 en cada par de vecinos (cerca en espacio y en tiempo) y `eps=1`.
 - **Con el archivo completo**, `vecino_mas_cercano` tarda 13 s (35 s con `solo_anteriores`) para 154.671 brotes con localización precisa; DBSCAN y Knox sobre los 75.548 brotes de PPA, 2 a 4 s (Knox con 99 permutaciones).
+
+## 2026-12-19. Tarea 6 (reproducibilidad y agentes)
+- **En mcp 2.x, `FastMCP` pasó a llamarse `MCPServer`** (`mcp.server.mcpserver`) y los atributos de los modelos de datos están en snake_case (`input_schema`, no `inputSchema`). Los ejemplos de internet con `from mcp.server.fastmcp import FastMCP` son de mcp 1.x.
+- **El cliente MCP de smolagents (`ToolCollection.from_mcp`, vía mcpadapt 0.1.20) no funciona con mcp 2.x** (importa `streamablehttp_client`, que ya no existe) y con mcp 1.x necesita además `websockets`.
+- **Para repetir un resultado byte a byte** hay que leer los datos por su ruta absoluta (la ruta aparece en el informe) y no escribir fechas de creación dentro del archivo de resultado.
+- **Las sugerencias de los filtros llegan como avisos de Python**, que un agente no ve: las herramientas los recogen y los devuelven en el texto de la respuesta.
+- **La herramienta `@tool` de smolagents necesita el código fuente de la función** (`inspect.getsource`): no funciona con funciones definidas en una consola interactiva.

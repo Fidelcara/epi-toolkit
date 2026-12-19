@@ -25,11 +25,17 @@ dependencies = [
     "pyyaml>=6",
 ]
 
+[project.scripts]
+# Servidor MCP por stdio: EPITOOLS_DATOS=/ruta/datos.parquet epitools-mcp
+epitools-mcp = "epitools.agentes.servidor_mcp:main"
+
 [project.optional-dependencies]
 # Guardar superficies de densidad como GeoTIFF
 raster = ["rasterio>=1.3"]
-# Herramientas para agentes (smolagents) y servidor MCP
-agentes = ["smolagents[litellm,mcp]>=1.20", "mcp>=2.0"]
+# Herramientas para agentes (smolagents) y servidor MCP. mcp<2 porque el cliente
+# MCP de smolagents (mcpadapt 0.1.20) aún no funciona con mcp 2; el servidor
+# funciona con las dos versiones.
+agentes = ["smolagents[litellm,mcp]>=1.20", "mcp>=1.10,<2", "websockets>=13"]
 dev = ["pytest>=8", "ruff>=0.5"]
 
 [tool.setuptools.packages.find]

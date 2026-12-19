@@ -4,7 +4,6 @@ import base64
 import html
 import json
 import warnings
-from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
@@ -37,7 +36,7 @@ CAMPOS_EDA = [
 TEXTOS_INFORME = {
     "es": {
         "titulo": "Informe exploratorio de brotes (WAHIS)",
-        "generado": "Generado el {fecha} con epitools {version}.",
+        "generado": "Generado con epitools {version}.",
         "datos": "Datos y filtro",
         "archivo": "Archivo",
         "consolidacion": "Consolidación",
@@ -66,7 +65,7 @@ TEXTOS_INFORME = {
     },
     "en": {
         "titulo": "Exploratory report of outbreaks (WAHIS)",
-        "generado": "Generated on {fecha} with epitools {version}.",
+        "generado": "Generated with epitools {version}.",
         "datos": "Data and filter",
         "archivo": "File",
         "consolidacion": "Consolidation",
@@ -164,7 +163,8 @@ def informe_eda(
       (imágenes en base64), con la cita de WOAH y el filtro al principio.
 
     Los avisos de las métricas (unidades mezcladas, valores negativos...) se
-    recogen en el informe y se vuelven a emitir.
+    recogen en el informe y se vuelven a emitir. El HTML no lleva la fecha de
+    creación, para que los mismos datos y filtro den siempre el mismo archivo.
 
     Args:
         df: Datos de brotes, preferiblemente pasados por `limpiar_wahis`.
@@ -278,11 +278,7 @@ def informe_eda(
         f'<html lang="{idioma}"><head><meta charset="utf-8">',
         f"<title>{html.escape(titulo)}</title><style>{ESTILO_HTML}</style></head><body>",
         f"<h1>{html.escape(titulo)}</h1>",
-        "<p>"
-        + textos["generado"].format(
-            fecha=datetime.now().strftime("%Y-%m-%d %H:%M"), version=epitools.__version__
-        )
-        + "</p>",
+        f"<p>{textos['generado'].format(version=epitools.__version__)}</p>",
         f'<p class="cita">{html.escape(texto_cita(fuente))}</p>',
         f"<h2>{textos['datos']}</h2><ul>",
         f"<li>{textos['archivo']}: {html.escape(str(fuente.get('ruta', '')))} "
