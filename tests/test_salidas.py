@@ -139,6 +139,24 @@ def test_repetir_comprueba_los_limites(ruta_muestra, tmp_path, monkeypatch):
         repetir_ejecucion(manifiesto)
 
 
+def test_filtro_vacio_es_un_error(ruta_muestra):
+    """Un filtro que no selecciona nada no da un 0 engañoso: explica por qué."""
+    filtro = {
+        "y": [
+            {
+                "filtro": "por_enfermedad",
+                "enfermedad": "African swine fever",
+                "coincidencia": "exacta",
+            },
+            {"filtro": "por_territorio", "iso": ["POL"]},
+        ]
+    }
+    with pytest.raises(ValueError, match="no selecciona ninguna fila") as error:
+        ejecutar_analisis(ruta_muestra, "metricas.recuentos", {}, filtro)
+    assert "African swine fever" in str(error.value)
+    assert "'POL' no aparece" not in str(error.value)  # POL existe: el aviso confundiría
+
+
 def test_datos_en_memoria(df_muestra, tmp_path):
     ejecucion = ejecutar_analisis(df_muestra, "metricas.completitud", {}, None, None, tmp_path)
     assert ejecucion.manifiesto["datos"]["sha256"] == df_muestra.attrs["fuente"]["sha256"]

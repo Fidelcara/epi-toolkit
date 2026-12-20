@@ -41,9 +41,11 @@ def filtrar_valores(df: pd.DataFrame, columna: str, valores: str | list[str]) ->
     """Filas cuyo valor en `columna` coincide con alguno de `valores`.
 
     La comparación no distingue mayúsculas ni tildes. Avisa de cada valor
-    buscado que no aparece en la columna.
+    buscado que no aparece en la columna (salvo si la tabla ya llega vacía).
     """
     valores = [valores] if isinstance(valores, str) else list(valores)
+    if df.empty:  # un filtro anterior ya lo vació: avisar aquí confundiría
+        return df
     buscados = {normalizar_texto(v) for v in valores}
     unicos = [str(u) for u in df[columna].dropna().unique()]
     encontrados = {normalizar_texto(u) for u in unicos}

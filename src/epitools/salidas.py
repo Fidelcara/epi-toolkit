@@ -182,7 +182,8 @@ def ejecutar_analisis(
         `Ejecucion` con el resultado, el manifiesto y el archivo principal.
 
     Raises:
-        ValueError: si la función no existe o el filtro no es válido.
+        ValueError: si la función no existe, si el filtro no es válido o si no
+            selecciona ninguna fila.
 
     No hace: no guarda copia de los datos de entrada; el manifiesto guarda su
     ruta y su hash SHA-256 para comprobar que son los mismos al repetir.
@@ -201,6 +202,12 @@ def ejecutar_analisis(
             tabla = consolidar_brote_especie(tabla, consolidacion)
         if especificacion_filtro:
             tabla = aplicar_filtro(tabla, especificacion_filtro)
+            if tabla.empty:  # casi siempre es un error del filtro: mejor pararse que dar 0
+                motivos = "; ".join(str(a.message) for a in avisos)
+                raise ValueError(
+                    "El filtro no selecciona ninguna fila. Corrígelo antes de analizar."
+                    + (f" Avisos: {motivos}" if motivos else "")
+                )
 
         # Parámetros que son archivos: se leen y se guarda su hash
         argumentos, archivos_extra = dict(parametros), {}
