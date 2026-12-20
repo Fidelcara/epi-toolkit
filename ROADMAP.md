@@ -6,8 +6,16 @@ Este documento es la especificación de trabajo para el agente que programa. Lee
 
 - Las tareas se hacen en orden de identificador (la 4B va después de la 4 y antes de la 5). No empieces una tarea si sus dependencias no tienen los tests en verde.
 - Cada tarea termina con: código en `src/epitools/`, tests en `tests/`, docstring completo y una línea en `CHANGELOG.md`.
-- Usa siempre `tests/fixtures/infur_muestra.csv` (3.070 filas) para los tests. El archivo completo solo se usa en las pruebas de rendimiento marcadas con `@pytest.mark.lento`.
+- Usa siempre `tests/fixtures/infur_muestra.csv` (3.062 filas) para los tests. El archivo completo solo se usa en las pruebas de rendimiento marcadas con `@pytest.mark.lento`.
 - Si una tarea exige una decisión que no está en este documento, no la inventes: añádela a la sección "Preguntas abiertas" y sigue con la siguiente tarea.
+
+## Estado (19-12-2026)
+
+Las tareas 0 a 7 están implementadas en la rama `implementacion-roadmap`, con una línea por tarea en `CHANGELOG.md`. Los tests con la muestra y las 6 pruebas de rendimiento con el archivo completo (`pytest -m lento`) están en verde.
+
+- **Probado:** cada criterio de aceptación tiene su test; el servidor MCP se ha probado con el cliente MCP de Python, con `ToolCollection.from_mcp` de smolagents (mcp 1.x) y con OpenCode 1.19.6, que lista las 12 herramientas y ejecuta `recuentos` (con un modelo simulado).
+- **Sin probar:** la evaluación con modelos reales (tarea 7.2), porque necesita Ollama y los modelos. El ejecutor se ha probado con modelos simulados.
+- **Pendiente de tu revisión:** las preguntas abiertas y las decisiones tomadas durante la implementación, al final de este documento.
 
 ## Principios de diseño
 
@@ -62,7 +70,7 @@ Dependencias base: `pandas`, `pyarrow`, `openpyxl`, `pandera`, `geopandas`, `sha
 - Convierte las fechas a `datetime64` y los identificadores a enteros o texto, según el diccionario.
 - Añade en `df.attrs` la ruta, el hash SHA-256 del archivo y la fecha de lectura.
 - Función auxiliar `cachear_parquet(ruta_xlsx) -> Path`: el xlsx de 50 MB tarda minutos en leerse; el parquet, segundos.
-*Aceptación:* leer la muestra devuelve 3.070 filas y 63 columnas con los tipos del diccionario; leer el mismo archivo dos veces da el mismo hash.
+*Aceptación:* leer la muestra devuelve 3.062 filas y 63 columnas con los tipos del diccionario; leer el mismo archivo dos veces da el mismo hash.
 
 **1.2 `EsquemaWAHIS`** (`esquema.py`, pandera)
 - Columnas obligatorias y tipos del diccionario.
@@ -295,3 +303,18 @@ Todas en `espacial/`. Reproyecta siempre a un CRS métrico antes de medir: EPSG:
 1. Consolidación de informes de seguimiento: ¿los recuentos de un informe posterior para el mismo brote y especie son incrementales (se suman) o sustituyen a los anteriores? La política por defecto será `suma` hasta que se confirme.
 2. Agrupación de especies: ¿qué grupos necesitas para tus proyectos (por ejemplo, distinguir aves de corral de traspatio)?
 3. Límites administrativos: ¿usas ya alguna capa de límites o se empieza con geoBoundaries?
+4. Política `ultimo_informe`: toma el último valor **no vacío** de cada recuento, porque los informes de seguimiento dejan vacíos los recuentos que no cambian. ¿Es la interpretación correcta?
+
+### Decisiones tomadas durante la implementación (revísalas)
+
+5. **CRS para zonas grandes.** La hoja de ruta solo preveía EPSG:3035 y UTM. La región "Europe" de WAHIS incluye Rusia y Asia central, fuera de la zona de uso de EPSG:3035, así que `crs_metrico` usa Mollweide (ESRI:54009, de igual área) para zonas de más de 12° de longitud fuera de Europa. Las distancias se miden siempre sobre la esfera (haversine), así que no dependen de esta elección.
+6. **`agregar_por_area` incluye por defecto las localizaciones aproximadas** (el resto de funciones espaciales las excluye). Son centroides administrativos y caen en el polígono correcto si los límites son de ese nivel o de uno superior.
+7. **`densidad_nucleo` devuelve un objeto `Superficie`** (malla, CRS, transformación, parámetros) en lugar de la tupla `(np.ndarray, transform)`: sin el CRS, la malla no se puede georreferenciar. El ancho de banda es la desviación típica del núcleo gaussiano.
+8. **Autocorrelación:** se añaden los pesos `rook` (los necesita el test del damero) y los valores p de LISA son bilaterales, como recomienda esda.
+9. **`estacionalidad` con `por`** dibuja el perfil mensual (% de brotes de cada grupo por mes) en lugar de un mapa de calor por grupo, que no permitiría comparar grupos de distinto tamaño.
+10. **Servidor MCP dentro del paquete** (`epitools.agentes.servidor_mcp`, comando `epitools-mcp`), con `mcp_server/servidor.py` como lanzador. Así funciona en cualquier carpeta una vez instalado el paquete.
+11. **mcp<2 en el extra `agentes`.** El servidor funciona con mcp 1.x (FastMCP) y 2.x (MCPServer), pero el cliente MCP de smolagents (mcpadapt 0.1.20) solo funciona con mcp 1.x. Cuando mcpadapt se actualice, se puede quitar el límite. Con smolagents no hace falta MCP: `herramientas()` da las mismas funciones.
+12. **Las herramientas de agente reciben el filtro como parámetro** en lugar de encadenar un `filtrar_brotes` previo: cada llamada es independiente y su manifiesto basta para repetirla. `filtrar_brotes` sirve para comprobar el filtro.
+13. **El informe HTML no lleva fecha de creación**, para que se pueda repetir byte a byte; la fecha está en el manifiesto.
+14. **Criterio de acierto de la evaluación.** Se añade a cada pregunta que responda con `final_answer` y solo el número. Se toma el último número de la respuesta (acepta "8,994" y "0,89"); los recuentos deben ser exactos, las proporciones admiten ±0,005 y las medianas y porcentajes ±0,5. `--tolerancia-rel` añade un margen relativo. Los códigos (ISO3) se buscan como palabra completa.
+15. **Un agente nuevo por pregunta** (sin memoria de las anteriores) y siempre con la muestra de los tests, porque las respuestas esperadas solo valen para ella.

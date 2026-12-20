@@ -1,0 +1,13 @@
+reason_for_notification,motivo_normalizado
+First occ in country,primera_aparicion_pais
+First occ in zone,primera_aparicion_zona
+New strain in countr,nueva_cepa_pais
+New strain in zone,nueva_cepa_zona
+reccurence disease,recurrencia_enfermedad
+recurrence strain,recurrencia_cepa
+Emerging disease,enfermedad_emergente
+unusual/new host,hospedador_nuevo_o_inusual
+New host,hospedador_nuevo
+Unexpected change,cambio_inesperado
+Change in epidemiology,cambio_epidemiologia
+New pathogen,patogeno_nuevo

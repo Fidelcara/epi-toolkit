@@ -1,0 +1,978 @@
+species,grupo_especie
+Accipiter atricapillus,aves_silvestres
+Accipiter brachyurus,aves_silvestres
+Accipiter cooperii,aves_silvestres
+Accipiter gentilis,aves_silvestres
+Accipiter gularis,aves_silvestres
+Accipiter melanoleucus,aves_silvestres
+Accipiter nisus,aves_silvestres
+Accipiter novaehollandiae,aves_silvestres
+Accipiter poliocephalus,aves_silvestres
+Accipiter striatus,aves_silvestres
+Accipiter trinotatus,aves_silvestres
+Accipiter trivirgatus,aves_silvestres
+Accipitridae (incognita),aves_silvestres
+Acridotheres cristatellus,aves_silvestres
+Acridotheres tristis,aves_silvestres
+Aechmophorus occidentalis,aves_silvestres
+Aegolius acadicus,aves_silvestres
+Aegypius monachus,aves_silvestres
+Aepyceros melampus,mamiferos_silvestres
+Aethia cristatella,aves_silvestres
+Agapornis personatus,aves_silvestres
+Agapornis roseicollis,aves_silvestres
+Agelaius phoeniceus,aves_silvestres
+Aix galericulata,aves_silvestres
+Aix sponsa,aves_silvestres
+Ajaia ajaja,aves_silvestres
+Al indeterminatum fau,silvestre_indeterminado
+Alca torda,aves_silvestres
+Alces alces,mamiferos_silvestres
+Alcidae (incognita),aves_silvestres
+Alectoris rufa,aves_silvestres
+Alle alle,aves_silvestres
+Alopochen aegyptiaca,aves_silvestres
+Alouatta caraya,mamiferos_silvestres
+Amazona aestiva,aves_silvestres
+Amazona farinosa,aves_silvestres
+Amazona ochrocephala,aves_silvestres
+Amazona oratrix,aves_silvestres
+Amazonetta brasiliensis,aves_silvestres
+Ameiurus nebulosus (fau),fauna_acuatica_silvestre
+Amph indeterminatum fau,anfibios
+Amphiprion ocellaris (fau),fauna_acuatica_silvestre
+Amphiprion perideraion (fau),fauna_acuatica_silvestre
+Anas acuta,aves_silvestres
+Anas americana,aves_silvestres
+Anas bahamensis,aves_silvestres
+Anas bernieri,aves_silvestres
+Anas carolinensis,aves_silvestres
+Anas clypeata,aves_silvestres
+Anas crecca,aves_silvestres
+Anas cyanoptera,aves_silvestres
+Anas discors,aves_silvestres
+Anas erythrorhyncha,aves_silvestres
+Anas falcata,aves_silvestres
+Anas flavirostris,aves_silvestres
+Anas formosa,aves_silvestres
+Anas fulvigula,aves_silvestres
+Anas georgica,aves_silvestres
+Anas penelope,aves_silvestres
+Anas platyrhynchos,aves_silvestres
+Anas poecilorhyncha,aves_silvestres
+Anas querquedula,aves_silvestres
+Anas rhynchotis,aves_silvestres
+Anas rubripes,aves_silvestres
+Anas sibilatrix,aves_silvestres
+Anas strepera,aves_silvestres
+Anas undulata,aves_silvestres
+Anas versicolor,aves_silvestres
+Anastomus oscitans,aves_silvestres
+Anatidae (incognita),aves_silvestres
+Andrias davidanus (fau) x Andrias japonicus  (fau),anfibios
+Andrias davidianus (fau),anfibios
+Anhinga anhinga,aves_silvestres
+Anser albifrons,aves_silvestres
+Anser anser,aves_silvestres
+Anser brachyrhynchus,aves_silvestres
+Anser caerulescens,aves_silvestres
+Anser cygnoides,aves_silvestres
+Anser erythropus,aves_silvestres
+Anser fabalis,aves_silvestres
+Anser indicus,aves_silvestres
+Anser rossii,aves_silvestres
+Anserinae (unidentified),aves_silvestres
+Anthropoides virgo,aves_silvestres
+Antidorcas marsupialis,mamiferos_silvestres
+Aonyx cinereus,mamiferos_silvestres
+Apidae (incognita),abejas
+Apistogramma cacatuoides (fau),fauna_acuatica_silvestre
+Aplodinotus grunniens,acuicultura
+Aplodinotus grunniens (fau),fauna_acuatica_silvestre
+Aptenodytes patagonicus,aves_silvestres
+Aquila audax,aves_silvestres
+Aquila chrysaetos,aves_silvestres
+Aquila clanga,aves_silvestres
+Aquila fasciata,aves_silvestres
+Aquila heliaca,aves_silvestres
+Aquila nipalensis,aves_silvestres
+Aquila rapax,aves_silvestres
+Ara ararauna,aves_silvestres
+Ara chloropterus,aves_silvestres
+Ara macao,aves_silvestres
+Ara militaris,aves_silvestres
+Aratinga auricapillus,aves_silvestres
+Arctictis binturong,mamiferos_silvestres
+Arctocephalus australis,mamiferos_silvestres
+Arctocephalus pusillus,mamiferos_silvestres
+Ardea alba,aves_silvestres
+Ardea cinerea,aves_silvestres
+Ardea cocoi,aves_silvestres
+Ardea herodias,aves_silvestres
+Ardea melanocephala,aves_silvestres
+Ardeidae (incognita),aves_silvestres
+Ardenna gravis,aves_silvestres
+Ardenna grisea,aves_silvestres
+Ardenna tenuirostris,aves_silvestres
+Ardeola grayii,aves_silvestres
+Arenaria interpres,aves_silvestres
+Arenaria melanocephala,aves_silvestres
+Asio flammeus,aves_silvestres
+Asio otus,aves_silvestres
+Astacus astacus (fau),fauna_acuatica_silvestre
+Ateles fusciceps,mamiferos_silvestres
+Athene cunicularia,aves_silvestres
+Athene noctua,aves_silvestres
+Austropotamobius pallipes,acuicultura
+Austropotamobius pallipes (fau),fauna_acuatica_silvestre
+Axis axis,mamiferos_silvestres
+Aythya affinis,aves_silvestres
+Aythya americana,aves_silvestres
+Aythya baeri,aves_silvestres
+Aythya collaris,aves_silvestres
+Aythya ferina,aves_silvestres
+Aythya fuligula,aves_silvestres
+Aythya marila,aves_silvestres
+Aythya nyroca,aves_silvestres
+Aythya valisineria,aves_silvestres
+Balearica regulorum,aves_silvestres
+Barbus paludinosus (fau),fauna_acuatica_silvestre
+Barbus peludinosus (fau),fauna_acuatica_silvestre
+Barbus poechii (fau),fauna_acuatica_silvestre
+Bees,abejas
+Birds,aves_corral
+Bison bonasus,mamiferos_silvestres
+Blastocerus dichotomus,mamiferos_silvestres
+Bombycillidae (incognita),aves_silvestres
+Bonasa umbellus,aves_silvestres
+Bos frontalis,mamiferos_silvestres
+Bos gaurus,mamiferos_silvestres
+Bos grunniens,mamiferos_silvestres
+Bos javanicus,mamiferos_silvestres
+Bostrychia hagedash,aves_silvestres
+Botaurus stellaris,aves_silvestres
+Bovidae (incognita),mamiferos_silvestres
+Bovine,bovino
+Branta bernicla,aves_silvestres
+Branta canadensis,aves_silvestres
+Branta hutchinsii,aves_silvestres
+Branta leucopsis,aves_silvestres
+Branta ruficollis,aves_silvestres
+Branta sandvicensis,aves_silvestres
+Brotogeris versicolurus,aves_silvestres
+Bubalus bubalis,mamiferos_silvestres
+Bubo africanus,aves_silvestres
+Bubo blakistoni,aves_silvestres
+Bubo bubo,aves_silvestres
+Bubo magellanicus,aves_silvestres
+Bubo scandiacus,aves_silvestres
+Bubo virginianus,aves_silvestres
+Bubulcus ibis,aves_silvestres
+Bucephala albeola,aves_silvestres
+Bucephala clangula,aves_silvestres
+Bucephala islandica,aves_silvestres
+Buffaloes,bovino
+Bufo bufo (fau),anfibios
+Bufo viridis (fau),anfibios
+Buteo buteo,aves_silvestres
+Buteo jamaicensis,aves_silvestres
+Buteo japonicus,aves_silvestres
+Buteo lagopus,aves_silvestres
+Buteo lineatus,aves_silvestres
+Buteo magnirostris,aves_silvestres
+Buteo platypterus,aves_silvestres
+Buteo polyosoma,aves_silvestres
+Buteo regalis,aves_silvestres
+Buteo rufofuscus,aves_silvestres
+Buteo swainsoni,aves_silvestres
+Buteogallus urubitinga,aves_silvestres
+CHAETOPHRACTUS VILLOSUS,mamiferos_silvestres
+Cacatua ducorpsii,aves_silvestres
+Cacatua galerita,aves_silvestres
+Caffrogobius nudiceps (fau),fauna_acuatica_silvestre
+Cairina moschata,aves_silvestres
+Calamospiza melanocorys,aves_silvestres
+Calidris alba,aves_silvestres
+Calidris alpina,aves_silvestres
+Calidris canutus,aves_silvestres
+Calidris fuscicollis,aves_silvestres
+Calidris maritima,aves_silvestres
+Calidris mauri,aves_silvestres
+Calidris minuta,aves_silvestres
+Calidris pusilla,aves_silvestres
+Callipepla californica,aves_silvestres
+Callonetta leucophrys,aves_silvestres
+Callorhinus ursinus,mamiferos_silvestres
+Calomyscus bailwardi,mamiferos_silvestres
+Camelidae (dom),camelidos
+Camelidae (incognita),mamiferos_silvestres
+Canidae (incognita),mamiferos_silvestres
+Canis aureus,mamiferos_silvestres
+Canis latrans,mamiferos_silvestres
+Canis lupus,mamiferos_silvestres
+Canis mesomelas,mamiferos_silvestres
+Capra ibex,mamiferos_silvestres
+Capra nubiana,mamiferos_silvestres
+Capra sibirica,mamiferos_silvestres
+Capreolus capreolus,mamiferos_silvestres
+Capricornis sumatraensis,mamiferos_silvestres
+Caprimulgus fossii,aves_silvestres
+Caracara cheriway,aves_silvestres
+Caracara plancus,aves_silvestres
+Carassius auratus,acuicultura
+Carassius gibelio (fau),fauna_acuatica_silvestre
+Carduelis carduelis,aves_silvestres
+Carduelis chloris,aves_silvestres
+Carduelis flammea,aves_silvestres
+Castor fiber,mamiferos_silvestres
+Casuariidae (incognita),aves_silvestres
+Cathartes aura,aves_silvestres
+Catharus minimus,aves_silvestres
+Catla catla,acuicultura
+Catopuma temminckii,mamiferos_silvestres
+Cats,carnivoros_domesticos
+Cattle,bovino
+Centrocercus urophasianus,aves_silvestres
+Cepphus carbo,aves_silvestres
+Cepphus grylle,aves_silvestres
+Ceratotherium simum,mamiferos_silvestres
+Cereopsis novaehollandiae,aves_silvestres
+Cerorhinca monocerata,aves_silvestres
+Cervidae (dom),otros_domesticos
+Cervus elaphus,mamiferos_silvestres
+Cervus unicolor,mamiferos_silvestres
+Channa aurantimaculata,acuicultura
+Channidae (fau) (incognita),fauna_acuatica_silvestre
+Charadriidae (incognita),aves_silvestres
+Charadrius alexandrinus,aves_silvestres
+Charadrius dubius,aves_silvestres
+Charadrius hiaticula,aves_silvestres
+Charadrius mongolus,aves_silvestres
+Charadrius nivosus,aves_silvestres
+Chenonetta jubata,aves_silvestres
+Cherax quadricarinatus,acuicultura
+Chlidonias hybrida,aves_silvestres
+Chlidonias leucopterus,aves_silvestres
+Chloephaga melanoptera,aves_silvestres
+Chloephaga picta,aves_silvestres
+Chondestes grammacus,aves_silvestres
+Chroicocephalus cirrocephalus,aves_silvestres
+Chroicocephalus hartlaubii,aves_silvestres
+Chroicocephalus maculipennis,aves_silvestres
+Chroicocephalus ridibundus,aves_silvestres
+Chrysolophus pictus,aves_silvestres
+Cichlidae (fau) (incognita),fauna_acuatica_silvestre
+Ciconia boyciana,aves_silvestres
+Ciconia ciconia,aves_silvestres
+Ciconia nigra,aves_silvestres
+Ciconiidae (incognita),aves_silvestres
+Circus aeruginosus,aves_silvestres
+Circus approximans,aves_silvestres
+Circus assimilis,aves_silvestres
+Circus cyaneus,aves_silvestres
+Circus maurus,aves_silvestres
+Circus pygargus,aves_silvestres
+Circus spilonotus,aves_silvestres
+Clanga pomarina,aves_silvestres
+Clangula hyemalis,aves_silvestres
+Clarias gariepinus,acuicultura
+Clarias gariepinus (fau),fauna_acuatica_silvestre
+Clarias ngamensis (fau),fauna_acuatica_silvestre
+Colinus virginianus,aves_silvestres
+Columba guinea,aves_silvestres
+Columba livia,aves_silvestres
+Columba livia domestica,aves_silvestres
+Columba palumboides,aves_silvestres
+Columba palumbus,aves_silvestres
+Columba pulchricollis,aves_silvestres
+Columbidae (incognita),aves_silvestres
+Columbina inca,aves_silvestres
+Columbina minuta,aves_silvestres
+Connochaetes gnou,mamiferos_silvestres
+Connochaetes taurinus,mamiferos_silvestres
+Copsychus saularis,aves_silvestres
+Coragyps atratus,aves_silvestres
+Corvidae (incognita),aves_silvestres
+Corvus albus,aves_silvestres
+Corvus brachyrhynchos,aves_silvestres
+Corvus caurinus,aves_silvestres
+Corvus corax,aves_silvestres
+Corvus cornix,aves_silvestres
+Corvus corone,aves_silvestres
+Corvus coronoides,aves_silvestres
+Corvus frugilegus,aves_silvestres
+Corvus macrorhynchos,aves_silvestres
+Corvus mellori,aves_silvestres
+Corvus monedula,aves_silvestres
+Corvus ossifragus,aves_silvestres
+Corvus splendens,aves_silvestres
+Coscoroba coscoroba,aves_silvestres
+Coturnix coturnix,aves_silvestres
+Coturnix japonica,aves_silvestres
+Cracidae (incognita),aves_silvestres
+Crassostrea gigas,acuicultura
+Crassostrea gigas (fau),fauna_acuatica_silvestre
+Crassostrea rhizophorae (fau),fauna_acuatica_silvestre
+Crassostrea virginica,acuicultura
+Crassostrea virginica (fau),fauna_acuatica_silvestre
+Cricetidae (incognita),mamiferos_silvestres
+Crocuta crocuta,mamiferos_silvestres
+Crus indeterminatum fau,fauna_acuatica_silvestre
+Cyanistes caeruleus,aves_silvestres
+Cyanocitta cristata,aves_silvestres
+Cyanocorax chrysops,aves_silvestres
+Cyanoliseus patagonus,aves_silvestres
+Cyclopterus lumpus (fau),fauna_acuatica_silvestre
+Cygnus (incognita),aves_silvestres
+Cygnus atratus,aves_silvestres
+Cygnus bewickii,aves_silvestres
+Cygnus buccinator,aves_silvestres
+Cygnus columbianus,aves_silvestres
+Cygnus cygnus,aves_silvestres
+Cygnus melancoryphus,aves_silvestres
+Cygnus olor,aves_silvestres
+Cynocephalus volans,mamiferos_silvestres
+Cyprinus carpio,acuicultura
+Cyprinus carpio (fau),fauna_acuatica_silvestre
+Cyprinus carpio x Carassius auratus,acuicultura
+Cyprinus rubrofuscus,acuicultura
+Dama dama,mamiferos_silvestres
+Delichon urbicum,aves_silvestres
+Dendrocopos major,aves_silvestres
+Dendrocygna arborea,aves_silvestres
+Dendrocygna autumnalis,aves_silvestres
+Dendrocygna bicolor,aves_silvestres
+Dendrocygna eytoni,aves_silvestres
+Dendrocygna viduata,aves_silvestres
+Dicentrarchus labrax (fau),fauna_acuatica_silvestre
+Didelphis marsupialis,mamiferos_silvestres
+Didelphis virginiana,mamiferos_silvestres
+Diopsittaca nobilis,aves_silvestres
+Dogs,carnivoros_domesticos
+Dolichotis patagonum,mamiferos_silvestres
+Dorsoma cepedianum,acuicultura
+Dorsoma cepedianum (fau),fauna_acuatica_silvestre
+Dromaiidae (incognita),aves_silvestres
+Dromaius novaehollandiae,aves_silvestres
+Egretta caerulea,aves_silvestres
+Egretta garzetta,aves_silvestres
+Egretta intermedia,aves_silvestres
+Egretta thula,aves_silvestres
+Enhydra lutris,mamiferos_silvestres
+Enicognathus ferrugineus,aves_silvestres
+Enicognathus leptorhynchus,aves_silvestres
+Epinephelus (incognita),acuicultura
+Epinephelus lanceolatus,acuicultura
+Equidae (dom),equidos
+Equus quagga,mamiferos_silvestres
+Eremophila alpestris,aves_silvestres
+Erinaceus concolor,mamiferos_silvestres
+Eriocheir japonicus,acuicultura
+Erithacus rubecula,aves_silvestres
+Esox lucius,acuicultura
+Esox lucius (fau),fauna_acuatica_silvestre
+Esox masquinongy,acuicultura
+Esox masquinongy (fau),fauna_acuatica_silvestre
+Estrildidae (incognita),aves_silvestres
+Eudocimus ruber,aves_silvestres
+Eudyptes chrysocome,aves_silvestres
+Eudyptula minor,aves_silvestres
+Euphagus cyanocephalus,aves_silvestres
+Falco biarmicus,aves_silvestres
+Falco cherrug,aves_silvestres
+Falco columbarius,aves_silvestres
+Falco mexicanus,aves_silvestres
+Falco naumanni,aves_silvestres
+Falco peregrinus,aves_silvestres
+Falco rusticolus,aves_silvestres
+Falco sparverius,aves_silvestres
+Falco subbuteo,aves_silvestres
+Falco tinnunculus,aves_silvestres
+Falco vespertinus,aves_silvestres
+Falconidae (incognita),aves_silvestres
+Felidae (incognita),mamiferos_silvestres
+Felis catus,mamiferos_silvestres
+Felis lynx,mamiferos_silvestres
+Felis silvestris,mamiferos_silvestres
+Fratercula arctica,aves_silvestres
+Fregata magnificens,aves_silvestres
+Fregata minor,aves_silvestres
+Fregatidae (incognita),aves_silvestres
+Fringilla coelebs,aves_silvestres
+Fringillidae (incognita),aves_silvestres
+Fulica americana,aves_silvestres
+Fulica armillata,aves_silvestres
+Fulica atra,aves_silvestres
+Fulmarus glacialis,aves_silvestres
+Fulmarus glacialoides,aves_silvestres
+Furnarius rufus,aves_silvestres
+Gadus morhua (fau),fauna_acuatica_silvestre
+Galliformes (incognita) (incognita),aves_silvestres
+Gallinago gallinago,aves_silvestres
+Gallinago stenura,aves_silvestres
+Gallinula chloropus,aves_silvestres
+Gallus gallus,aves_silvestres
+Garrulus glandarius,aves_silvestres
+Gavia arctica,aves_silvestres
+Gavia immer,aves_silvestres
+Gavia pacifica,aves_silvestres
+Gavia stellata,aves_silvestres
+Gaviidae (incognita),aves_silvestres
+Gazella dorcas,mamiferos_silvestres
+Gazella gazella,mamiferos_silvestres
+Gazella granti,mamiferos_silvestres
+Gazella subgutturosa,mamiferos_silvestres
+Gelochelidon nilotica,aves_silvestres
+Genetta genetta,mamiferos_silvestres
+Geopelia striata,aves_silvestres
+Geranoaetus melanoleucus,aves_silvestres
+Geronticus eremita,aves_silvestres
+Giraffa camelopardalis,mamiferos_silvestres
+Glossopsitta pusilla,aves_silvestres
+Goats,ovino_caprino
+Gorilla gorilla,mamiferos_silvestres
+Gruidae (incognita),aves_silvestres
+Grus americana,aves_silvestres
+Grus canadensis,aves_silvestres
+Grus grus,aves_silvestres
+Grus japonensis,aves_silvestres
+Grus leucogeranus,aves_silvestres
+Grus monacha,aves_silvestres
+Grus paradisea,aves_silvestres
+Grus vipio,aves_silvestres
+Gulosus aristotelis,aves_silvestres
+Gymnogyps californianus,aves_silvestres
+Gymnorhina tibicen,aves_silvestres
+Gypaetus barbatus,aves_silvestres
+Gyps africanus,aves_silvestres
+Gyps fulvus,aves_silvestres
+Haematopodidae (incognita),aves_silvestres
+Haematopus ater,aves_silvestres
+Haematopus moquini,aves_silvestres
+Haematopus ostralegus,aves_silvestres
+Haematopus palliatus,aves_silvestres
+Haliaeetus albicilla,aves_silvestres
+Haliaeetus leucocephalus,aves_silvestres
+Haliaeetus pelagicus,aves_silvestres
+Haliaeetus vocifer,aves_silvestres
+Halichoerus grypus,mamiferos_silvestres
+Haliotis discushannai,acuicultura
+Haliotis iris,acuicultura
+Haliotis rubra,acuicultura
+Haliotis rufescens,acuicultura
+Haliotis tuberculata (fau),fauna_acuatica_silvestre
+Harpactes erythrocephalus,aves_silvestres
+Hepsetus odoe (fau),fauna_acuatica_silvestre
+Herpestes ichneumon,mamiferos_silvestres
+Hieraaetus pennatus,aves_silvestres
+Hieraaëtus fasciatus,aves_silvestres
+Himantopus himantopus,aves_silvestres
+Hippopotamidae (incognita),mamiferos_silvestres
+Hippopotamus amphibius,mamiferos_silvestres
+Hippotragus equinus,mamiferos_silvestres
+Hippotragus niger,mamiferos_silvestres
+Hirundinidae (incognita),aves_silvestres
+Hirundo rustica,aves_silvestres
+Hydroprogne caspia,aves_silvestres
+Ichthyaetus melanocephalus,aves_silvestres
+Icteridae (incognita),aves_silvestres
+Inimicus japonicus,acuicultura
+Junco hyemalis,aves_silvestres
+Kobus defassa,mamiferos_silvestres
+Kobus ellipsiprymnus,mamiferos_silvestres
+Labeo Capensis (fau),fauna_acuatica_silvestre
+Labrus mixtus,acuicultura
+Lagopus lagopus,aves_silvestres
+Lagothrix lagotricha,mamiferos_silvestres
+Lalage nigra,aves_silvestres
+Lama glama,mamiferos_silvestres
+Laniidae (incognita),aves_silvestres
+Laridae (incognita),aves_silvestres
+Larosterna inca,aves_silvestres
+Larus argentatus,aves_silvestres
+Larus armenicus,aves_silvestres
+Larus atricilla,aves_silvestres
+Larus audouinii,aves_silvestres
+Larus belcheri,aves_silvestres
+Larus brachyrhynchus,aves_silvestres
+Larus brunicephalus,aves_silvestres
+Larus cachinnans,aves_silvestres
+Larus californicus,aves_silvestres
+Larus canus,aves_silvestres
+Larus crassirostris,aves_silvestres
+Larus delawarensis,aves_silvestres
+Larus dominicanus,aves_silvestres
+Larus fuscus,aves_silvestres
+Larus genei,aves_silvestres
+Larus glaucescens,aves_silvestres
+Larus glaucoides,aves_silvestres
+Larus hyperboreus,aves_silvestres
+Larus ichthyaetus,aves_silvestres
+Larus marinus,aves_silvestres
+Larus michahellis,aves_silvestres
+Larus novaehollandiae,aves_silvestres
+Larus occidentalis,aves_silvestres
+Larus pacificus,aves_silvestres
+Larus philadelphia,aves_silvestres
+Larus pipixcan,aves_silvestres
+Larus ridibundus,aves_silvestres
+Larus schistisagus,aves_silvestres
+Larus scopulinus,aves_silvestres
+Larus smithsonianus,aves_silvestres
+Larus thayeri,aves_silvestres
+Lates calcarifer,acuicultura
+Lathamus discolor,aves_silvestres
+Leopardus geoffroyi,mamiferos_silvestres
+Lepomis macrochirus,acuicultura
+Lepomis macrochirus (fau),fauna_acuatica_silvestre
+Leporidae (incognita),mamiferos_silvestres
+Leptailurus serval,mamiferos_silvestres
+Leptoptilos javanicus,aves_silvestres
+Lepus alleni,mamiferos_silvestres
+Lepus californicus,mamiferos_silvestres
+Lepus capensis,mamiferos_silvestres
+Lepus europaeus,mamiferos_silvestres
+Lepus granatensis,mamiferos_silvestres
+Lepus saxatilis,mamiferos_silvestres
+Lepus timidus,mamiferos_silvestres
+Leucocarbo atriceps,aves_silvestres
+Leucophaeus modestus,aves_silvestres
+Leucophaeus scoresbii,aves_silvestres
+Lissotron vulgaris,anfibios
+Litopenaeus vannamei,acuicultura
+Litopenaeus vannamei (fau),fauna_acuatica_silvestre
+Lonchura striata,aves_silvestres
+Lontra canadensis,mamiferos_silvestres
+Lontra felina,mamiferos_silvestres
+Lontra provocax,mamiferos_silvestres
+Lophodytes cucullatus,aves_silvestres
+Lophura leucomelanos,aves_silvestres
+Lophura nycthemera,aves_silvestres
+Loxodonta africana,mamiferos_silvestres
+Loxodonta cyclotis,mamiferos_silvestres
+Lutra lutra,mamiferos_silvestres
+Lynx canadensis,mamiferos_silvestres
+Lynx lynx,mamiferos_silvestres
+Lynx rufus,mamiferos_silvestres
+Macrobrachium rosenbergii,acuicultura
+Macrobrachium rosenbergii (fau),fauna_acuatica_silvestre
+Macronectes giganteus,aves_silvestres
+Macronectes halli,aves_silvestres
+Macropus giganteus,mamiferos_silvestres
+Mandrillus sphinx,mamiferos_silvestres
+Mareca strepera,aves_silvestres
+Marmaronetta angustirostris,aves_silvestres
+Marmota marmota,mamiferos_silvestres
+Martes americana,mamiferos_silvestres
+Martes flavigula,mamiferos_silvestres
+Martes martes,mamiferos_silvestres
+Martes zibellina,mamiferos_silvestres
+Mazama americana,mamiferos_silvestres
+Mazama gouazoubira,mamiferos_silvestres
+Mazama nana,mamiferos_silvestres
+Megascops asio,aves_silvestres
+Megascops choliba,aves_silvestres
+Megascops kennicottii,aves_silvestres
+Melanitta fusca,aves_silvestres
+Melanitta nigra,aves_silvestres
+Melanitta perspicillata,aves_silvestres
+Meleagris gallopavo,aves_silvestres
+Meles meles,mamiferos_silvestres
+Melogale moschata,mamiferos_silvestres
+Melopsittacus undulatus,aves_silvestres
+Melospiza lincolnii,aves_silvestres
+Melospiza melodia,aves_silvestres
+Mephitidae (incognita),mamiferos_silvestres
+Mephitis mephitis,mamiferos_silvestres
+Meretrix lyrata,acuicultura
+Meretrix taiwanica,acuicultura
+Mergellus albellus,aves_silvestres
+Mergus merganser,aves_silvestres
+Mergus serrator,aves_silvestres
+Mergus squamatus,aves_silvestres
+Metapenaeus ensis (fau),fauna_acuatica_silvestre
+Metapenaeus macleayi (fau),fauna_acuatica_silvestre
+Mico melanurus,mamiferos_silvestres
+Microcarba africanus,aves_silvestres
+Microcarbo coronatus,aves_silvestres
+Micropterus dolomieu,acuicultura
+Micropterus dolomieu (fau),fauna_acuatica_silvestre
+Micropterus salmoides,acuicultura
+Microtus ochrogaster,mamiferos_silvestres
+Milvago chimango,aves_silvestres
+Milvus migrans,aves_silvestres
+Milvus milvus,aves_silvestres
+Mirounga leonina,mamiferos_silvestres
+Mochokidae (fau) (incognita),fauna_acuatica_silvestre
+Mol indeterminatum,acuicultura
+Morone chrysops (fau),fauna_acuatica_silvestre
+Morus bassanus,aves_silvestres
+Morus capensis,aves_silvestres
+Morus serrator,aves_silvestres
+Motacillidae (incognita),aves_silvestres
+Moxostoma anisurum,acuicultura
+Moxostoma anisurum (fau),fauna_acuatica_silvestre
+Moxostoma macrolepidotum,acuicultura
+Moxostoma macrolepidotum (fau),fauna_acuatica_silvestre
+Mus musculus,mamiferos_silvestres
+Mustela erminea,mamiferos_silvestres
+Mustela furo,mamiferos_silvestres
+Mustela putorius,mamiferos_silvestres
+Mustelidae (dom),otros_domesticos
+Mycteria americana,aves_silvestres
+Mycteria leucocephala,aves_silvestres
+Myiopsitta monachus,aves_silvestres
+Myrmecophaga tridactyla,mamiferos_silvestres
+Mytilus edulis,acuicultura
+Mytilus edulis (fau),fauna_acuatica_silvestre
+Mytilus galloprovincialis,acuicultura
+Nannopterum brasilianum,aves_silvestres
+Nasua nasua,mamiferos_silvestres
+Neogobius melanostomus (fau),fauna_acuatica_silvestre
+Neovison vison,mamiferos_silvestres
+Nestor notabilis,aves_silvestres
+Netta peposaca,aves_silvestres
+Netta rufina,aves_silvestres
+Numenius arquata,aves_silvestres
+Numenius phaeopus,aves_silvestres
+Numida meleagris,aves_silvestres
+Numididae (incognita),aves_silvestres
+Nyctanassa violacea,aves_silvestres
+Nyctereutes procyonoides,mamiferos_silvestres
+Nycticorax nycticorax,aves_silvestres
+Nymphicus hollandicus,aves_silvestres
+Oceanites oceanicus,aves_silvestres
+Odobenus rosmarus,mamiferos_silvestres
+Odocoileus hemionus,mamiferos_silvestres
+Odocoileus virginianus,mamiferos_silvestres
+Oncorhynchus mykiss,acuicultura
+Oncorhynchus mykiss (fau),fauna_acuatica_silvestre
+Oreochromis niloticus,acuicultura
+Oreochromis niloticus x Oreochromis mossambicus,acuicultura
+Oreochromis spp,acuicultura
+Oreochromis spp (fau),fauna_acuatica_silvestre
+Ortalis Vetula,aves_silvestres
+Oryctolagus cuniculus,mamiferos_silvestres
+Oryx gazella,mamiferos_silvestres
+Ostrea angasi,acuicultura
+Ostrea chilensis,acuicultura
+Ostrea chilensis (fau),fauna_acuatica_silvestre
+Ostrea edulis,acuicultura
+Ostrea edulis (fau),fauna_acuatica_silvestre
+Ostreidae (fau) (incognita),fauna_acuatica_silvestre
+Otaria flavescens,mamiferos_silvestres
+Otariidae (incognita),mamiferos_silvestres
+Other species,sin_clasificar
+Otidiphaps nobilis,aves_silvestres
+Otus scops,aves_silvestres
+Ovis ammon,mamiferos_silvestres
+Ovis orientalis,mamiferos_silvestres
+Oxyura jamaicensis,aves_silvestres
+Pachyptila desolata,aves_silvestres
+Pacifastacus leniusculus (fau),fauna_acuatica_silvestre
+Pan troglodytes,mamiferos_silvestres
+Pandion haliaetus,aves_silvestres
+Panthera leo,mamiferos_silvestres
+Panthera onca,mamiferos_silvestres
+Panthera pardus,mamiferos_silvestres
+Panthera pardus orientalis,mamiferos_silvestres
+Panthera tigris,mamiferos_silvestres
+Panthera uncia,mamiferos_silvestres
+Papio ursinus,mamiferos_silvestres
+Parabuteo unicinctus,aves_silvestres
+Paralichthys olivaceus,acuicultura
+Paridae (incognita),aves_silvestres
+Parulidae (incognita),aves_silvestres
+Parus major,aves_silvestres
+Passer domesticus,aves_silvestres
+Passer montanus,aves_silvestres
+Passerculus sandwichensis,aves_silvestres
+Passeridae (incognita),aves_silvestres
+Passeriformes (incognita) (incognita),aves_silvestres
+Pavo cristatus,aves_silvestres
+Pecten Novaezelandiae (fau),fauna_acuatica_silvestre
+Pekania pennanti,mamiferos_silvestres
+Pelecanidae (incognita),aves_silvestres
+Pelecanoides garnotii,aves_silvestres
+Pelecanoides georgicus,aves_silvestres
+Pelecanus crispus,aves_silvestres
+Pelecanus erythrorhynchos,aves_silvestres
+Pelecanus occidentalis,aves_silvestres
+Pelecanus onocrotalus,aves_silvestres
+Pelecanus philippensis,aves_silvestres
+Pelecanus rufescens,aves_silvestres
+Pelecanus thagus,aves_silvestres
+Pelophylax esculentus (fau),anfibios
+Penaeus esculentus (fau),fauna_acuatica_silvestre
+Penaeus indicus,acuicultura
+Penaeus monodon,acuicultura
+Penaeus monodon (fau),fauna_acuatica_silvestre
+Penaeus spp (fau),fauna_acuatica_silvestre
+Penaeus stylirostris,acuicultura
+Penaeus vannamei,acuicultura
+Penaeus vannamei (fau),fauna_acuatica_silvestre
+Perca flavescens,acuicultura
+Perca flavescens (fau),fauna_acuatica_silvestre
+Perdix perdix,aves_silvestres
+Perna canaliculus,acuicultura
+Pernis apivorus,aves_silvestres
+Peromyscus sonoriensis,mamiferos_silvestres
+Phacochoerus africanus,mamiferos_silvestres
+Phalacrocoracidae (incognita),aves_silvestres
+Phalacrocorax auritus,aves_silvestres
+Phalacrocorax bougainvillii,aves_silvestres
+Phalacrocorax brasilianus,aves_silvestres
+Phalacrocorax capensis,aves_silvestres
+Phalacrocorax carbo,aves_silvestres
+Phalacrocorax fuscescens,aves_silvestres
+Phalacrocorax gaimardi,aves_silvestres
+Phalacrocorax lucidus,aves_silvestres
+Phalacrocorax neglectus,aves_silvestres
+Phalacrocorax punctatus,aves_silvestres
+Phalacrocorax pygmaeus,aves_silvestres
+Phalaropus lobatus,aves_silvestres
+Phasianidae (incognita),aves_silvestres
+Phasianus colchicus,aves_silvestres
+Philomachus pugnax,aves_silvestres
+Phoca vitulina,mamiferos_silvestres
+Phoebastria irrorata,aves_silvestres
+Phoenicopteridae (incognita),aves_silvestres
+Phoenicopterus chilensis,aves_silvestres
+Phoenicopterus minor,aves_silvestres
+Phoenicopterus roseus,aves_silvestres
+Phoenicopterus ruber,aves_silvestres
+Phylloscopus borealis,aves_silvestres
+Phylloscopus trochilus,aves_silvestres
+Pica hudsonia,aves_silvestres
+Pica pica,aves_silvestres
+Picus viridis,aves_silvestres
+Pinctada margaritifera (fau),fauna_acuatica_silvestre
+Pionus maximiliani,aves_silvestres
+Piranga rubra,aves_silvestres
+Pis indeterminatum,acuicultura
+Pis indeterminatum fau,fauna_acuatica_silvestre
+Platalea leucorodia,aves_silvestres
+Platalea minor,aves_silvestres
+Platichthys stellatus,acuicultura
+Plectropterus gambensis,aves_silvestres
+Plegadis chihi,aves_silvestres
+Plegadis falcinellus,aves_silvestres
+Ploceus velatus,aves_silvestres
+Pluvialis apricaria,aves_silvestres
+Pluvialis dominica,aves_silvestres
+Pluvialis squatarola,aves_silvestres
+Podiceps auritus,aves_silvestres
+Podiceps cristatus,aves_silvestres
+Podiceps grisegena,aves_silvestres
+Podiceps major,aves_silvestres
+Podiceps nigricollis,aves_silvestres
+Podicipedidae (incognita),aves_silvestres
+Podilymbus podiceps,aves_silvestres
+Pomoxis nigromaculatus,acuicultura
+Porphyrio porphyrio,aves_silvestres
+Portunidae (fau) (incognita),fauna_acuatica_silvestre
+Portunidae (incognita),acuicultura
+Portunus trituberculatus,acuicultura
+Potamochoerus larvatus,mamiferos_silvestres
+Potamochoerus porcus,mamiferos_silvestres
+Prionailurus bengalensis,mamiferos_silvestres
+Prionailurus viverrinus,mamiferos_silvestres
+Procambarus alleni,acuicultura
+Procambarus clarkii (fau),fauna_acuatica_silvestre
+Procapra gutturosa,mamiferos_silvestres
+Procellaria aequinoctialis,aves_silvestres
+Procellariidae (incognita),aves_silvestres
+Procyon lotor,mamiferos_silvestres
+Pronolagus rupestris,mamiferos_silvestres
+Pseudois nayaur,mamiferos_silvestres
+Psittacidae (incognita),aves_silvestres
+Psittacula derbiana,aves_silvestres
+Psittacula eupatria,aves_silvestres
+Psittacula krameri,aves_silvestres
+Psittacus erithacus,aves_silvestres
+Pterodroma macroptera,aves_silvestres
+Pteroglossus castanotis,aves_silvestres
+Pterois volitans (fau),fauna_acuatica_silvestre
+Puffinus gavia,aves_silvestres
+Puffinus puffinus,aves_silvestres
+Puma concolor,mamiferos_silvestres
+Pusa hispida,mamiferos_silvestres
+Pycnonotus goiavier,aves_silvestres
+Pycnonotus jocosus,aves_silvestres
+Pycnonotus sinensis,aves_silvestres
+Pygochelidon cyanoleuca,aves_silvestres
+Pygoscelis papua,aves_silvestres
+Pyrrhula pyrrhula,aves_silvestres
+Quiscalus mexicanus,aves_silvestres
+Quiscalus quiscula,aves_silvestres
+Rabbits,lagomorfos_domesticos
+Rabbits/hares (mixed group),lagomorfos_domesticos
+Rachycentron canadum,acuicultura
+Rallidae (incognita),aves_silvestres
+Rallus aquaticus,aves_silvestres
+Ramphastos cuvieri,aves_silvestres
+Rana catesbeiana,anfibios
+Rana temporaria (fau),anfibios
+Rangifer tarandus,mamiferos_silvestres
+Raphicerus campestris,mamiferos_silvestres
+Recurvirostra avosetta,aves_silvestres
+Rhea americana,aves_silvestres
+Rheidae (incognita),aves_silvestres
+Rissa tridactyla,aves_silvestres
+Rupicapra pyrenaica,mamiferos_silvestres
+Rupicapra rupicapra,mamiferos_silvestres
+Rynchops niger,aves_silvestres
+Sagittarius serpentarius,aves_silvestres
+Saiga tatarica,mamiferos_silvestres
+Saimiri sciureus,mamiferos_silvestres
+Salamandra salamandra,anfibios
+Salamandra salamandra (fau),anfibios
+Salamandridae (fau) (incognita),anfibios
+Salmo marmoratus,acuicultura
+Salmo salar,acuicultura
+Salmo salar (fau),fauna_acuatica_silvestre
+Salmo trutta,acuicultura
+Salmonidae (incognita),acuicultura
+Sarcoramphus papa,aves_silvestres
+Schilbe intermedius (fau),fauna_acuatica_silvestre
+Sciurus aberti,mamiferos_silvestres
+Sciurus carolinensis,mamiferos_silvestres
+Scolopacidae (incognita),aves_silvestres
+Scolopax minor,aves_silvestres
+Scolopax rusticola,aves_silvestres
+Serinus canaria,aves_silvestres
+Seriola dumerili,acuicultura
+Sheep,ovino_caprino
+Sheep/goats (mixed herd),ovino_caprino
+Siluriformes (fau) (incognita) (incognita),fauna_acuatica_silvestre
+Somateria mollissima,aves_silvestres
+Spatula clypeata,aves_silvestres
+Spatula cyanoptera,aves_silvestres
+Spatula puna,aves_silvestres
+Spatula querquedula,aves_silvestres
+Spheniscidae (incognita),aves_silvestres
+Spheniscus demersus,aves_silvestres
+Spheniscus humboldti,aves_silvestres
+Spilornis cheela,aves_silvestres
+Spizaetus nipalensis,aves_silvestres
+Stercorarius antarcticus,aves_silvestres
+Stercorarius chilensis,aves_silvestres
+Stercorarius maccormicki,aves_silvestres
+Stercorarius parasiticus,aves_silvestres
+Stercorarius skua,aves_silvestres
+Sterna dougallii,aves_silvestres
+Sterna eurygnatha,aves_silvestres
+Sterna forsteri,aves_silvestres
+Sterna hirundinacea,aves_silvestres
+Sterna hirundo,aves_silvestres
+Sterna paradisaea,aves_silvestres
+Sterna striata,aves_silvestres
+Sternula albifrons,aves_silvestres
+Stizostedion vitreum (fau),fauna_acuatica_silvestre
+Streptopelia capicola,aves_silvestres
+Streptopelia decaocto,aves_silvestres
+Streptopelia senegalensis,aves_silvestres
+Streptopelia turtur,aves_silvestres
+Strigidae (incognita),aves_silvestres
+Strigiformes (incognita) (incognita),aves_silvestres
+Strix aluco,aves_silvestres
+Strix nebulosa,aves_silvestres
+Strix seloputo,aves_silvestres
+Strix uralensis,aves_silvestres
+Strix varia,aves_silvestres
+Struthio camelus,aves_silvestres
+Struthionidae (incognita),aves_silvestres
+Sturnella neglecta,aves_silvestres
+Sturnidae (incognita),aves_silvestres
+Sturnus vulgaris,aves_silvestres
+Suidae (incognita),jabali
+Sula capensis,aves_silvestres
+Sula leucogaster,aves_silvestres
+Sula nebouxii,aves_silvestres
+Sula sula,aves_silvestres
+Sula variegata,aves_silvestres
+Sulidae (incognita),aves_silvestres
+Suncus murinus,mamiferos_silvestres
+Sus barbatus,jabali
+Sus cebifrons,jabali
+Sus philippensis,jabali
+Sus salvanius,jabali
+Sus scrofa,jabali
+Swine,porcino_domestico
+Sylvia atricapilla,aves_silvestres
+Sylvicapra grimmia,mamiferos_silvestres
+Sylviidae (incognita),aves_silvestres
+Sylvilagus audubonii,mamiferos_silvestres
+Sylvilagus floridanus,mamiferos_silvestres
+Sylvilagus nuttallii,mamiferos_silvestres
+Syncerus caffer,mamiferos_silvestres
+Synthliboramphus antiquus,aves_silvestres
+Syrmaticus reevesii,aves_silvestres
+Tachybaptus ruficollis,aves_silvestres
+Tachycineta bicolor,aves_silvestres
+Tachyeres pteneres,aves_silvestres
+Tadorna ferruginea,aves_silvestres
+Tadorna tadorna,aves_silvestres
+Taeniopygia guttata,aves_silvestres
+Taxidea taxus,mamiferos_silvestres
+Thalamita crenata (fau),fauna_acuatica_silvestre
+Thalassarche melanophris,aves_silvestres
+Thalasseus acuflavidus,aves_silvestres
+Thalasseus bergii,aves_silvestres
+Thalasseus elegans,aves_silvestres
+Thalasseus maximus,aves_silvestres
+Thalasseus sandvicensis,aves_silvestres
+Theristicus melanopis,aves_silvestres
+Threskiornis aethiopicus,aves_silvestres
+Threskiornis melanocephalus,aves_silvestres
+Threskiornithidae (incognita),aves_silvestres
+Tilapia rendalli (fau),fauna_acuatica_silvestre
+Tilapia sparrmanii (fau),fauna_acuatica_silvestre
+Tor douronensis,acuicultura
+Tor douronensis (fau),fauna_acuatica_silvestre
+Tragelaphus angasii,mamiferos_silvestres
+Tragelaphus strepsiceros,mamiferos_silvestres
+Trichechus manatus,mamiferos_silvestres
+Tridacna crocea (fau),fauna_acuatica_silvestre
+Tridacna maxima (fau),fauna_acuatica_silvestre
+Tringa flavipes,aves_silvestres
+Tringa glareola,aves_silvestres
+Tringa melanoleuca,aves_silvestres
+Tringa ochropus,aves_silvestres
+Tringa semipalmata,aves_silvestres
+Tringa totanus,aves_silvestres
+Triturus cristatus,anfibios
+Turdidae (incognita),aves_silvestres
+Turdus grayi,aves_silvestres
+Turdus iliacus,aves_silvestres
+Turdus merula,aves_silvestres
+Turdus migratorius,aves_silvestres
+Turdus pallidus,aves_silvestres
+Turdus philomelos,aves_silvestres
+Turdus pilaris,aves_silvestres
+Tursiops truncatus (fau),mamiferos_silvestres
+Tyrannus verticalis,aves_silvestres
+Tyto alba,aves_silvestres
+Tyto longimembris,aves_silvestres
+Tytonidae (incognita),aves_silvestres
+Uria aalge,aves_silvestres
+Uria lomvia,aves_silvestres
+Urile penicillatus,aves_silvestres
+Ursus americanus,mamiferos_silvestres
+Ursus arctos,mamiferos_silvestres
+Ursus maritimus,mamiferos_silvestres
+Vanellus chilensis,aves_silvestres
+Vanellus spinosus,aves_silvestres
+Vanellus vanellus,aves_silvestres
+Vicugna pacos,mamiferos_silvestres
+Viverridae (incognita),mamiferos_silvestres
+Vulpes corsac,mamiferos_silvestres
+Vulpes lagopus,mamiferos_silvestres
+Vulpes vulpes,mamiferos_silvestres
+Vultur gryphus,aves_silvestres
+Xema sabini,aves_silvestres
+Xenopus laevis,anfibios
+Zenaida asiatica,aves_silvestres
+Zenaida macroura,aves_silvestres
+Zosterops japonicus,aves_silvestres
+Zosterops meyeni,aves_silvestres
